@@ -10,3 +10,5 @@ Validated locally on December 9, 2026:
 - Changing the follow-up STFT window from 100 ms to 80/120 ms changed the reported 85 Hz-region levels at 200/300 ms by at most approximately 1.56 dB. Small differences should not be over-ranked.
 
 GitHub Actions repeats installation, the 23 tests, and archive verification on Ubuntu/Python 3.12. Remote workflow status is available in the repository Actions tab; local results do not certify hardware calibration or acoustical acceptance.
+
+Initial CI exposed that standalone calibration helpers require the documented `studio_measure` working directory for test discovery. The workflow and root README now use that directory consistently; this is the v0.1.1 publication fix.

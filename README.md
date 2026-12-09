@@ -70,7 +70,7 @@ python3 -m venv .venv
 # macOS/Linux; on Windows use .venv\Scripts\activate
 source .venv/bin/activate
 python -m pip install -e ./studio_measure
-python -m unittest discover -s studio_measure/tests -v
+(cd studio_measure && python -m unittest discover -s tests -v)
 python tools/verify_archive.py
 ```
 
