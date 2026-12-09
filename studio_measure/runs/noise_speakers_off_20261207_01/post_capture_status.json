@@ -1,0 +1,39 @@
+{
+  "/audio/java/input-device": {
+    "device": "Yamaha DM3"
+  },
+  "/audio/java/input-channel": {
+    "channel": 9
+  },
+  "/audio/samplerate": {
+    "value": 48000.0,
+    "unit": "Hz"
+  },
+  "/rta/status": {
+    "enabled": true,
+    "running": false
+  },
+  "/generator/status": {
+    "enabled": true,
+    "playing": false,
+    "signal": "linearsweep",
+    "level": -30.0,
+    "levelUnit": "dBFS"
+  },
+  "/rta/configuration": {
+    "mode": "Spectrum",
+    "smoothing": "None",
+    "fftLength": "64k",
+    "window": "Hann",
+    "averaging": "None",
+    "stopAt": false,
+    "stopAtValue": 100,
+    "maximumOverlap": "50%",
+    "calcDistortionEnabled": false,
+    "restartCaptureOnGeneratorChange": false,
+    "stopGeneratorWithRTA": false,
+    "use64BitFFT": true,
+    "adjustRTALevels": false,
+    "fundamentalFromSineGen": true
+  }
+}

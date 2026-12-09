@@ -1,0 +1,1379 @@
+{
+  "record_count": 34,
+  "path_count": 12,
+  "method": "Same processing as S1-P1 plot: raw signed IR normalized to absolute maximum; 100-10000 Hz zero-phase 4th-order Butterworth + squared Hilbert envelope + 7-sample RMS-power smoothing; envelope normalized to its maximum within -1 to +3 ms of raw IR maximum.",
+  "display": "All 34 repeats drawn pale; latest record per each of 12 paths drawn strong. No averaging across paths.",
+  "source_styles": {
+    "S1": "solid",
+    "S2": "dashed"
+  },
+  "limits": [
+    "No timing reference; peak-aligned traces do not retain physical flight time.",
+    "Envelope levels are band-limited, smoothed relative values, not calibrated SPL or dBA.",
+    "Local maxima are candidates, not proof of discrete wall reflections; speaker and signal-chain responses are included.",
+    "All repeats displayed; only latest two per path form the existing report primary set.",
+    "S1-P5 review remains pending; no treatment or new physical measurement performed."
+  ],
+  "records": [
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 1,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.497157995761867
+        },
+        {
+          "delay_ms": 5.229166666666667,
+          "relative_envelope_db": -15.61949347486815
+        },
+        {
+          "delay_ms": 5.854166666666666,
+          "relative_envelope_db": -16.333188103280797
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.938734891699013
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -19.824665254790027
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.71326012054505
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.45301709959147
+        },
+        {
+          "delay_ms": 13.083333333333334,
+          "relative_envelope_db": -21.91725431833803
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 2,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.460859958555083
+        },
+        {
+          "delay_ms": 5.229166666666667,
+          "relative_envelope_db": -15.700049863178712
+        },
+        {
+          "delay_ms": 5.854166666666666,
+          "relative_envelope_db": -16.29911065746004
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.96258807825999
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -19.803942035146115
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.865015671306914
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.38848955691666
+        },
+        {
+          "delay_ms": 13.083333333333334,
+          "relative_envelope_db": -21.783243423283345
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 3,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.50071119590487
+        },
+        {
+          "delay_ms": 5.229166666666667,
+          "relative_envelope_db": -15.65632703374451
+        },
+        {
+          "delay_ms": 5.854166666666666,
+          "relative_envelope_db": -16.339572109811805
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.982198285623248
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -20.087814859940785
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.942202877522014
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.391759420572136
+        },
+        {
+          "delay_ms": 13.083333333333334,
+          "relative_envelope_db": -21.90353037111705
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 4,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.453980789399907
+        },
+        {
+          "delay_ms": 5.229166666666667,
+          "relative_envelope_db": -15.603433799269588
+        },
+        {
+          "delay_ms": 5.854166666666666,
+          "relative_envelope_db": -16.322273737267857
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.951088917036188
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -20.22913318796909
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.807486361191643
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.353851603191195
+        },
+        {
+          "delay_ms": 13.104166666666666,
+          "relative_envelope_db": -21.776056726749665
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 5,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.445885437243994
+        },
+        {
+          "delay_ms": 5.541666666666667,
+          "relative_envelope_db": -15.45349128689444
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.966070741961232
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -19.72541372627743
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.980404877945226
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.342243335452103
+        },
+        {
+          "delay_ms": 13.104166666666666,
+          "relative_envelope_db": -22.324859551246185
+        },
+        {
+          "delay_ms": 3.395833333333333,
+          "relative_envelope_db": -22.362198840990125
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 6,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.442285405288608
+        },
+        {
+          "delay_ms": 5.229166666666667,
+          "relative_envelope_db": -15.676628321801658
+        },
+        {
+          "delay_ms": 5.854166666666666,
+          "relative_envelope_db": -16.288187013229532
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.903912410731664
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -19.573960704540013
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.800365963751688
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.34266334134199
+        },
+        {
+          "delay_ms": 13.083333333333334,
+          "relative_envelope_db": -22.23161090494176
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P1",
+      "repeat": 7,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.583333333333333,
+          "relative_envelope_db": -13.455931538507542
+        },
+        {
+          "delay_ms": 5.541666666666667,
+          "relative_envelope_db": -15.604065600097812
+        },
+        {
+          "delay_ms": 2.520833333333333,
+          "relative_envelope_db": -16.92668405130076
+        },
+        {
+          "delay_ms": 20.4375,
+          "relative_envelope_db": -19.504361821026528
+        },
+        {
+          "delay_ms": 13.708333333333332,
+          "relative_envelope_db": -20.75615093460693
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -21.3195342777961
+        },
+        {
+          "delay_ms": 13.104166666666666,
+          "relative_envelope_db": -22.000061806003323
+        },
+        {
+          "delay_ms": 3.395833333333333,
+          "relative_envelope_db": -22.32095386151162
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P2",
+      "repeat": 1,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.875,
+          "relative_envelope_db": -9.231472351548035
+        },
+        {
+          "delay_ms": 6.604166666666667,
+          "relative_envelope_db": -15.507720462823222
+        },
+        {
+          "delay_ms": 9.6875,
+          "relative_envelope_db": -18.093056442127633
+        },
+        {
+          "delay_ms": 7.3125,
+          "relative_envelope_db": -20.511670104732247
+        },
+        {
+          "delay_ms": 18.770833333333332,
+          "relative_envelope_db": -20.735314119902057
+        },
+        {
+          "delay_ms": 1.3958333333333333,
+          "relative_envelope_db": -21.4635015072935
+        },
+        {
+          "delay_ms": 4.6875,
+          "relative_envelope_db": -21.492508317144612
+        },
+        {
+          "delay_ms": 13.854166666666668,
+          "relative_envelope_db": -21.629226292332916
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P2",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.875,
+          "relative_envelope_db": -9.241812701184465
+        },
+        {
+          "delay_ms": 6.604166666666667,
+          "relative_envelope_db": -15.637824386673294
+        },
+        {
+          "delay_ms": 9.6875,
+          "relative_envelope_db": -18.254517756694874
+        },
+        {
+          "delay_ms": 7.291666666666667,
+          "relative_envelope_db": -20.423497417210108
+        },
+        {
+          "delay_ms": 18.791666666666668,
+          "relative_envelope_db": -20.8513209222074
+        },
+        {
+          "delay_ms": 10.958333333333334,
+          "relative_envelope_db": -21.237786530056205
+        },
+        {
+          "delay_ms": 1.3958333333333333,
+          "relative_envelope_db": -21.46371758626686
+        },
+        {
+          "delay_ms": 4.6875,
+          "relative_envelope_db": -21.492626479306956
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P3",
+      "repeat": 1,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.9375,
+          "relative_envelope_db": -6.389837906889383
+        },
+        {
+          "delay_ms": 11.0625,
+          "relative_envelope_db": -12.264987778146377
+        },
+        {
+          "delay_ms": 9.083333333333334,
+          "relative_envelope_db": -15.58091351161309
+        },
+        {
+          "delay_ms": 7.020833333333333,
+          "relative_envelope_db": -15.922545495491974
+        },
+        {
+          "delay_ms": 4.3125,
+          "relative_envelope_db": -16.25597836832803
+        },
+        {
+          "delay_ms": 9.958333333333332,
+          "relative_envelope_db": -16.296689141706594
+        },
+        {
+          "delay_ms": 18.0625,
+          "relative_envelope_db": -17.643896060016672
+        },
+        {
+          "delay_ms": 21.208333333333332,
+          "relative_envelope_db": -18.406807431381864
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P3",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.9375,
+          "relative_envelope_db": -6.401935181580001
+        },
+        {
+          "delay_ms": 11.0625,
+          "relative_envelope_db": -12.252639422883789
+        },
+        {
+          "delay_ms": 9.083333333333334,
+          "relative_envelope_db": -15.63860478181195
+        },
+        {
+          "delay_ms": 7.0,
+          "relative_envelope_db": -15.730017864058368
+        },
+        {
+          "delay_ms": 4.3125,
+          "relative_envelope_db": -16.30705303948669
+        },
+        {
+          "delay_ms": 9.958333333333332,
+          "relative_envelope_db": -16.608648870344652
+        },
+        {
+          "delay_ms": 18.0625,
+          "relative_envelope_db": -17.876691485247875
+        },
+        {
+          "delay_ms": 21.208333333333332,
+          "relative_envelope_db": -18.480956312785054
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P3",
+      "repeat": 3,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.9375,
+          "relative_envelope_db": -6.423730241808833
+        },
+        {
+          "delay_ms": 11.0625,
+          "relative_envelope_db": -12.342163108131423
+        },
+        {
+          "delay_ms": 7.0,
+          "relative_envelope_db": -15.37385632944985
+        },
+        {
+          "delay_ms": 9.083333333333334,
+          "relative_envelope_db": -15.554015238280343
+        },
+        {
+          "delay_ms": 4.3125,
+          "relative_envelope_db": -16.275193454968687
+        },
+        {
+          "delay_ms": 9.958333333333332,
+          "relative_envelope_db": -16.712802460902466
+        },
+        {
+          "delay_ms": 18.0625,
+          "relative_envelope_db": -17.954892064906417
+        },
+        {
+          "delay_ms": 21.208333333333332,
+          "relative_envelope_db": -18.69724733374464
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P4",
+      "repeat": 1,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.5416666666666665,
+          "relative_envelope_db": -6.886489079044566
+        },
+        {
+          "delay_ms": 8.541666666666666,
+          "relative_envelope_db": -8.695188907349689
+        },
+        {
+          "delay_ms": 4.4375,
+          "relative_envelope_db": -11.532829124984843
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -11.64762031351161
+        },
+        {
+          "delay_ms": 9.208333333333334,
+          "relative_envelope_db": -14.47333038656322
+        },
+        {
+          "delay_ms": 9.916666666666668,
+          "relative_envelope_db": -15.078204364461982
+        },
+        {
+          "delay_ms": 11.1875,
+          "relative_envelope_db": -15.379240267710529
+        },
+        {
+          "delay_ms": 15.104166666666666,
+          "relative_envelope_db": -15.833940214783297
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P4",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.5416666666666665,
+          "relative_envelope_db": -6.665733948767915
+        },
+        {
+          "delay_ms": 8.541666666666666,
+          "relative_envelope_db": -8.804296790441455
+        },
+        {
+          "delay_ms": 4.4375,
+          "relative_envelope_db": -11.40446220175295
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -11.421044061126466
+        },
+        {
+          "delay_ms": 1.4791666666666665,
+          "relative_envelope_db": -13.153660510851836
+        },
+        {
+          "delay_ms": 9.208333333333334,
+          "relative_envelope_db": -14.602292181407151
+        },
+        {
+          "delay_ms": 9.9375,
+          "relative_envelope_db": -15.010760441435536
+        },
+        {
+          "delay_ms": 3.7916666666666665,
+          "relative_envelope_db": -15.604389577357907
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P4",
+      "repeat": 3,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.958333333333333,
+          "relative_envelope_db": -6.679537761147358
+        },
+        {
+          "delay_ms": 8.520833333333334,
+          "relative_envelope_db": -8.744632795392313
+        },
+        {
+          "delay_ms": 4.458333333333333,
+          "relative_envelope_db": -11.332762662247603
+        },
+        {
+          "delay_ms": 3.5625,
+          "relative_envelope_db": -12.579451717428
+        },
+        {
+          "delay_ms": 9.208333333333334,
+          "relative_envelope_db": -14.251805565354914
+        },
+        {
+          "delay_ms": 9.916666666666668,
+          "relative_envelope_db": -15.10699724632913
+        },
+        {
+          "delay_ms": 14.9375,
+          "relative_envelope_db": -15.82216173279511
+        },
+        {
+          "delay_ms": 11.166666666666666,
+          "relative_envelope_db": -15.981316216903807
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P5",
+      "repeat": 1,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 5.4375,
+          "relative_envelope_db": -11.196915895817995
+        },
+        {
+          "delay_ms": 3.2083333333333335,
+          "relative_envelope_db": -12.56568623351184
+        },
+        {
+          "delay_ms": 8.708333333333334,
+          "relative_envelope_db": -14.318451941063287
+        },
+        {
+          "delay_ms": 10.916666666666666,
+          "relative_envelope_db": -16.035003843335744
+        },
+        {
+          "delay_ms": 2.416666666666667,
+          "relative_envelope_db": -17.701985176614315
+        },
+        {
+          "delay_ms": 12.854166666666666,
+          "relative_envelope_db": -17.733165881467556
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -18.112875082287275
+        },
+        {
+          "delay_ms": 11.979166666666668,
+          "relative_envelope_db": -18.369172928424348
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P5",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 5.4375,
+          "relative_envelope_db": -11.31390711547084
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -12.458615309866552
+        },
+        {
+          "delay_ms": 8.708333333333334,
+          "relative_envelope_db": -14.96347466559724
+        },
+        {
+          "delay_ms": 11.0,
+          "relative_envelope_db": -16.665039413419983
+        },
+        {
+          "delay_ms": 12.854166666666666,
+          "relative_envelope_db": -17.773891632680623
+        },
+        {
+          "delay_ms": 11.979166666666668,
+          "relative_envelope_db": -17.834466353839993
+        },
+        {
+          "delay_ms": 1.4583333333333335,
+          "relative_envelope_db": -18.137220091150816
+        },
+        {
+          "delay_ms": 2.2916666666666665,
+          "relative_envelope_db": -18.937334575523515
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P5",
+      "repeat": 3,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 5.4375,
+          "relative_envelope_db": -10.522882986120102
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -12.50673563815024
+        },
+        {
+          "delay_ms": 8.708333333333334,
+          "relative_envelope_db": -14.142634491078688
+        },
+        {
+          "delay_ms": 11.0625,
+          "relative_envelope_db": -16.471295805032703
+        },
+        {
+          "delay_ms": 1.5,
+          "relative_envelope_db": -17.524080341331093
+        },
+        {
+          "delay_ms": 12.854166666666666,
+          "relative_envelope_db": -17.674563224807493
+        },
+        {
+          "delay_ms": 11.979166666666668,
+          "relative_envelope_db": -18.39985552735893
+        },
+        {
+          "delay_ms": 4.833333333333334,
+          "relative_envelope_db": -19.14829736490858
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P6",
+      "repeat": 1,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.5416666666666665,
+          "relative_envelope_db": -10.751549687883141
+        },
+        {
+          "delay_ms": 12.520833333333334,
+          "relative_envelope_db": -11.66098998018603
+        },
+        {
+          "delay_ms": 10.5625,
+          "relative_envelope_db": -11.903922538992681
+        },
+        {
+          "delay_ms": 6.020833333333334,
+          "relative_envelope_db": -14.062465047128583
+        },
+        {
+          "delay_ms": 7.208333333333333,
+          "relative_envelope_db": -14.249598902311789
+        },
+        {
+          "delay_ms": 3.479166666666667,
+          "relative_envelope_db": -14.379508408148723
+        },
+        {
+          "delay_ms": 5.375,
+          "relative_envelope_db": -14.402696941976615
+        },
+        {
+          "delay_ms": 13.145833333333334,
+          "relative_envelope_db": -15.165715450827278
+        }
+      ]
+    },
+    {
+      "source": "S1",
+      "point": "P6",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 2.5416666666666665,
+          "relative_envelope_db": -10.717866512330524
+        },
+        {
+          "delay_ms": 12.5,
+          "relative_envelope_db": -11.62109111862474
+        },
+        {
+          "delay_ms": 10.5625,
+          "relative_envelope_db": -11.934026940318141
+        },
+        {
+          "delay_ms": 6.020833333333334,
+          "relative_envelope_db": -14.041069786100898
+        },
+        {
+          "delay_ms": 7.208333333333333,
+          "relative_envelope_db": -14.231568203382473
+        },
+        {
+          "delay_ms": 3.479166666666667,
+          "relative_envelope_db": -14.419798928004177
+        },
+        {
+          "delay_ms": 5.375,
+          "relative_envelope_db": -14.431927824068715
+        },
+        {
+          "delay_ms": 13.145833333333334,
+          "relative_envelope_db": -15.153972205952492
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P1",
+      "repeat": 1,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 6.916666666666666,
+          "relative_envelope_db": -1.8117080389472235
+        },
+        {
+          "delay_ms": 12.104166666666666,
+          "relative_envelope_db": -10.549308411459123
+        },
+        {
+          "delay_ms": 2.916666666666667,
+          "relative_envelope_db": -10.77987954205522
+        },
+        {
+          "delay_ms": 10.75,
+          "relative_envelope_db": -10.956093557648174
+        },
+        {
+          "delay_ms": 1.3333333333333333,
+          "relative_envelope_db": -12.03148560266036
+        },
+        {
+          "delay_ms": 12.895833333333334,
+          "relative_envelope_db": -12.63729805138432
+        },
+        {
+          "delay_ms": 9.5625,
+          "relative_envelope_db": -13.89038561181367
+        },
+        {
+          "delay_ms": 4.833333333333334,
+          "relative_envelope_db": -13.994026286276274
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P1",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 6.916666666666666,
+          "relative_envelope_db": -1.873581800318334
+        },
+        {
+          "delay_ms": 12.104166666666666,
+          "relative_envelope_db": -10.693651152860795
+        },
+        {
+          "delay_ms": 2.916666666666667,
+          "relative_envelope_db": -10.796030120316516
+        },
+        {
+          "delay_ms": 10.75,
+          "relative_envelope_db": -10.923114516411594
+        },
+        {
+          "delay_ms": 1.3333333333333333,
+          "relative_envelope_db": -12.021689092847197
+        },
+        {
+          "delay_ms": 12.895833333333334,
+          "relative_envelope_db": -12.685136727932203
+        },
+        {
+          "delay_ms": 9.5625,
+          "relative_envelope_db": -13.816966150957064
+        },
+        {
+          "delay_ms": 4.833333333333334,
+          "relative_envelope_db": -14.005522171731037
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P2",
+      "repeat": 1,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.833333333333333,
+          "relative_envelope_db": -12.70051356868553
+        },
+        {
+          "delay_ms": 9.6875,
+          "relative_envelope_db": -13.110088767923934
+        },
+        {
+          "delay_ms": 14.25,
+          "relative_envelope_db": -13.145953742513704
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -13.568245604544593
+        },
+        {
+          "delay_ms": 1.3125,
+          "relative_envelope_db": -13.846468433885867
+        },
+        {
+          "delay_ms": 12.854166666666666,
+          "relative_envelope_db": -16.090235533055903
+        },
+        {
+          "delay_ms": 11.708333333333332,
+          "relative_envelope_db": -16.742141833947123
+        },
+        {
+          "delay_ms": 7.541666666666667,
+          "relative_envelope_db": -17.400284441905605
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P2",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.833333333333333,
+          "relative_envelope_db": -12.722044803625025
+        },
+        {
+          "delay_ms": 9.6875,
+          "relative_envelope_db": -13.102166704366269
+        },
+        {
+          "delay_ms": 14.25,
+          "relative_envelope_db": -13.13035604026149
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -13.407114632825156
+        },
+        {
+          "delay_ms": 1.3125,
+          "relative_envelope_db": -13.854349780495397
+        },
+        {
+          "delay_ms": 12.854166666666666,
+          "relative_envelope_db": -15.89658369324978
+        },
+        {
+          "delay_ms": 11.708333333333332,
+          "relative_envelope_db": -16.520763401751637
+        },
+        {
+          "delay_ms": 7.541666666666667,
+          "relative_envelope_db": -17.434014988707332
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P2",
+      "repeat": 3,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.833333333333333,
+          "relative_envelope_db": -12.70339797305882
+        },
+        {
+          "delay_ms": 9.6875,
+          "relative_envelope_db": -13.075202291703434
+        },
+        {
+          "delay_ms": 14.25,
+          "relative_envelope_db": -13.125733076200653
+        },
+        {
+          "delay_ms": 3.1875,
+          "relative_envelope_db": -13.541620609467223
+        },
+        {
+          "delay_ms": 1.3125,
+          "relative_envelope_db": -13.869583720427023
+        },
+        {
+          "delay_ms": 12.854166666666666,
+          "relative_envelope_db": -15.999300084487437
+        },
+        {
+          "delay_ms": 11.708333333333332,
+          "relative_envelope_db": -16.655643456038057
+        },
+        {
+          "delay_ms": 7.541666666666667,
+          "relative_envelope_db": -17.412795489821278
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P3",
+      "repeat": 1,
+      "primary": false,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.395833333333333,
+          "relative_envelope_db": -7.601164568406702
+        },
+        {
+          "delay_ms": 4.479166666666667,
+          "relative_envelope_db": -13.331791297023457
+        },
+        {
+          "delay_ms": 5.479166666666667,
+          "relative_envelope_db": -17.359322395183504
+        },
+        {
+          "delay_ms": 9.854166666666668,
+          "relative_envelope_db": -17.735994727817975
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -17.969902498116056
+        },
+        {
+          "delay_ms": 10.770833333333334,
+          "relative_envelope_db": -18.761710430384312
+        },
+        {
+          "delay_ms": 12.875,
+          "relative_envelope_db": -19.510358128041858
+        },
+        {
+          "delay_ms": 16.541666666666668,
+          "relative_envelope_db": -19.648693525406003
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P3",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.395833333333333,
+          "relative_envelope_db": -7.608599012900505
+        },
+        {
+          "delay_ms": 4.479166666666667,
+          "relative_envelope_db": -13.303121336329248
+        },
+        {
+          "delay_ms": 5.479166666666667,
+          "relative_envelope_db": -17.37805090682646
+        },
+        {
+          "delay_ms": 9.854166666666668,
+          "relative_envelope_db": -17.7470932219724
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -17.97269230256334
+        },
+        {
+          "delay_ms": 10.770833333333334,
+          "relative_envelope_db": -18.776850044386386
+        },
+        {
+          "delay_ms": 12.875,
+          "relative_envelope_db": -19.40724746555332
+        },
+        {
+          "delay_ms": 16.541666666666668,
+          "relative_envelope_db": -19.63011408265556
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P3",
+      "repeat": 3,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.395833333333333,
+          "relative_envelope_db": -7.600896079647789
+        },
+        {
+          "delay_ms": 4.479166666666667,
+          "relative_envelope_db": -13.296119735009704
+        },
+        {
+          "delay_ms": 5.479166666666667,
+          "relative_envelope_db": -17.397814403117387
+        },
+        {
+          "delay_ms": 9.854166666666668,
+          "relative_envelope_db": -17.624657255884102
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -17.974591129746713
+        },
+        {
+          "delay_ms": 10.770833333333334,
+          "relative_envelope_db": -18.86509449047753
+        },
+        {
+          "delay_ms": 12.875,
+          "relative_envelope_db": -19.36789428943156
+        },
+        {
+          "delay_ms": 16.541666666666668,
+          "relative_envelope_db": -19.69071018815862
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P4",
+      "repeat": 1,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.0833333333333335,
+          "relative_envelope_db": -6.588427634799729
+        },
+        {
+          "delay_ms": 7.416666666666667,
+          "relative_envelope_db": -11.20776626441586
+        },
+        {
+          "delay_ms": 10.6875,
+          "relative_envelope_db": -14.67672527261282
+        },
+        {
+          "delay_ms": 19.895833333333336,
+          "relative_envelope_db": -15.131077153102666
+        },
+        {
+          "delay_ms": 16.520833333333332,
+          "relative_envelope_db": -15.137240207377886
+        },
+        {
+          "delay_ms": 14.333333333333334,
+          "relative_envelope_db": -15.332493557503376
+        },
+        {
+          "delay_ms": 23.041666666666664,
+          "relative_envelope_db": -15.562035891154778
+        },
+        {
+          "delay_ms": 9.958333333333332,
+          "relative_envelope_db": -16.01242340896971
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P4",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 3.0625,
+          "relative_envelope_db": -6.585454308712308
+        },
+        {
+          "delay_ms": 7.416666666666667,
+          "relative_envelope_db": -11.142411939621788
+        },
+        {
+          "delay_ms": 10.708333333333334,
+          "relative_envelope_db": -14.864293765678326
+        },
+        {
+          "delay_ms": 16.520833333333332,
+          "relative_envelope_db": -14.906157167639599
+        },
+        {
+          "delay_ms": 19.895833333333336,
+          "relative_envelope_db": -15.091381936075173
+        },
+        {
+          "delay_ms": 14.333333333333334,
+          "relative_envelope_db": -15.262080043517727
+        },
+        {
+          "delay_ms": 23.041666666666664,
+          "relative_envelope_db": -15.730841587008179
+        },
+        {
+          "delay_ms": 9.958333333333332,
+          "relative_envelope_db": -16.13568419473443
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P5",
+      "repeat": 1,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.395833333333333,
+          "relative_envelope_db": -11.535428805530067
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -18.402629261198612
+        },
+        {
+          "delay_ms": 20.458333333333332,
+          "relative_envelope_db": -19.45858142041366
+        },
+        {
+          "delay_ms": 6.791666666666666,
+          "relative_envelope_db": -21.53796109171978
+        },
+        {
+          "delay_ms": 2.9375,
+          "relative_envelope_db": -22.310213417344215
+        },
+        {
+          "delay_ms": 2.0625,
+          "relative_envelope_db": -22.95313784213606
+        },
+        {
+          "delay_ms": 3.7291666666666665,
+          "relative_envelope_db": -23.19204840199623
+        },
+        {
+          "delay_ms": 5.541666666666667,
+          "relative_envelope_db": -23.305025229061144
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P5",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.395833333333333,
+          "relative_envelope_db": -11.421128755499502
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -18.42361534488809
+        },
+        {
+          "delay_ms": 20.458333333333332,
+          "relative_envelope_db": -19.73732797031601
+        },
+        {
+          "delay_ms": 6.791666666666666,
+          "relative_envelope_db": -21.8039306743851
+        },
+        {
+          "delay_ms": 3.7291666666666665,
+          "relative_envelope_db": -22.34354572463147
+        },
+        {
+          "delay_ms": 2.916666666666667,
+          "relative_envelope_db": -22.644580308363516
+        },
+        {
+          "delay_ms": 5.5625,
+          "relative_envelope_db": -22.72702686921761
+        },
+        {
+          "delay_ms": 14.604166666666666,
+          "relative_envelope_db": -23.228514177927266
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P6",
+      "repeat": 1,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.958333333333334,
+          "relative_envelope_db": -15.309144349135323
+        },
+        {
+          "delay_ms": 5.729166666666666,
+          "relative_envelope_db": -17.72313973055372
+        },
+        {
+          "delay_ms": 6.395833333333333,
+          "relative_envelope_db": -18.86992154901322
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -18.888773541478066
+        },
+        {
+          "delay_ms": 7.729166666666666,
+          "relative_envelope_db": -21.353487557620582
+        },
+        {
+          "delay_ms": 7.0,
+          "relative_envelope_db": -21.397864769413886
+        },
+        {
+          "delay_ms": 2.3125,
+          "relative_envelope_db": -24.539186395855793
+        },
+        {
+          "delay_ms": 20.520833333333332,
+          "relative_envelope_db": -24.5891454164086
+        }
+      ]
+    },
+    {
+      "source": "S2",
+      "point": "P6",
+      "repeat": 2,
+      "primary": true,
+      "candidate_local_peaks_1_50ms": [
+        {
+          "delay_ms": 4.958333333333334,
+          "relative_envelope_db": -15.32484691397594
+        },
+        {
+          "delay_ms": 5.729166666666666,
+          "relative_envelope_db": -17.744378850895167
+        },
+        {
+          "delay_ms": 6.375,
+          "relative_envelope_db": -18.87434144296715
+        },
+        {
+          "delay_ms": 1.3541666666666667,
+          "relative_envelope_db": -18.90741104790002
+        },
+        {
+          "delay_ms": 7.729166666666666,
+          "relative_envelope_db": -21.39745863786191
+        },
+        {
+          "delay_ms": 7.0,
+          "relative_envelope_db": -21.463581766189627
+        },
+        {
+          "delay_ms": 20.520833333333332,
+          "relative_envelope_db": -24.53020006396573
+        },
+        {
+          "delay_ms": 2.3125,
+          "relative_envelope_db": -24.565685609080617
+        }
+      ]
+    }
+  ]
+}

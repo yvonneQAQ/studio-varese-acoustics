@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/audiomacgyver/rew-iqc",
+  "commit": "5a1e3721c47efd296822368b5062b8187d700c36",
+  "version": "1.4.1",
+  "files": ["rew_iqc.py", "LICENSE"],
+  "modified": false,
+  "used": ["REWClient", "LimitMask.check_magnitude"]
+}

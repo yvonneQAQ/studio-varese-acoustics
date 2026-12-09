@@ -1,0 +1,68 @@
+{
+  "source_data": "output/studio_rir_six_positions_2026-12-07/analysis_data.json",
+  "source": "S1",
+  "receiver": "P1",
+  "primary_repeats": [
+    6,
+    7
+  ],
+  "original_uuids": [
+    "46580757-9f22-4883-b50a-21aff9724394",
+    "6cfeacb7-c5ed-4919-ae05-7d953afa7042"
+  ],
+  "bands": [
+    {
+      "octave_center_hz": 500,
+      "accepted_pair_t20_seconds": 0.19640827205106481,
+      "individual_accepted_t20_seconds": [
+        0.19795670367719898,
+        0.19485984042493062
+      ],
+      "r_squared": [
+        0.9845504311618646,
+        0.9839018125764257
+      ],
+      "acceptance": "both individual fits accepted, repeat relative difference <=20%"
+    },
+    {
+      "octave_center_hz": 1000,
+      "accepted_pair_t20_seconds": null,
+      "individual_accepted_t20_seconds": [
+        null,
+        0.12880006084298204
+      ],
+      "r_squared": [
+        0.9778346380606086,
+        0.9820943453984887
+      ],
+      "acceptance": "not accepted; see individual fit values/quality"
+    },
+    {
+      "octave_center_hz": 2000,
+      "accepted_pair_t20_seconds": null,
+      "individual_accepted_t20_seconds": [
+        null,
+        null
+      ],
+      "r_squared": [
+        0.9770281818651614,
+        0.9727939759219391
+      ],
+      "acceptance": "not accepted; see individual fit values/quality"
+    },
+    {
+      "octave_center_hz": 4000,
+      "accepted_pair_t20_seconds": 0.146109322674187,
+      "individual_accepted_t20_seconds": [
+        0.14658163124414725,
+        0.14563701410422675
+      ],
+      "r_squared": [
+        0.9871610596999781,
+        0.9882814233815976
+      ],
+      "acceptance": "both individual fits accepted, repeat relative difference <=20%"
+    }
+  ],
+  "note": "Replots saved screened estimates without changing fits or interpolating rejected bands. Individual acceptance includes R squared >= 0.98 and fit/noise safeguards; paired acceptance additionally requires both fits and relative repeat difference <= 20%. These project checks do not certify ISO compliance. Only the four report bands were evaluated."
+}

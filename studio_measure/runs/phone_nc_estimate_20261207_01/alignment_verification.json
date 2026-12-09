@@ -1,0 +1,31 @@
+{
+  "/generator/status": {
+    "enabled": true,
+    "playing": false,
+    "signal": "sine",
+    "level": -60.0,
+    "levelUnit": "dBFS"
+  },
+  "/rta/status": {
+    "enabled": true,
+    "running": false
+  },
+  "/audio/java/input-device": {
+    "device": "Yamaha DM3"
+  },
+  "/audio/java/input-channel": {
+    "channel": 9
+  },
+  "/audio/input-cal": {
+    "currentInputSelection": "Yamaha DM3 No name 1",
+    "separateCalFileForEachInput": false,
+    "inputDeviceIsCWeighted": false,
+    "calDataAllInputs": {
+      "calFilePath": "",
+      "dBFSAt94dBSPL": -17.329072467035076,
+      "fullScaleSineVrms": 1.0
+    }
+  },
+  "same_block_spl_offset_verified": true,
+  "actual_offset_db": 111.32907246703508
+}

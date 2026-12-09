@@ -1,0 +1,30 @@
+{
+  "/audio/status": {
+    "enabled": true,
+    "ready": true
+  },
+  "/audio/java/input-device": {
+    "device": "Yamaha DM3"
+  },
+  "/audio/java/inputs": [
+    "Default Input",
+    "No name 1"
+  ],
+  "/audio/java/input": {
+    "input": "No name 1"
+  },
+  "/audio/java/input-channel": {
+    "channel": 1
+  },
+  "/audio/input-options": {
+    "invert": false,
+    "highPass": false,
+    "virtualBalanced": false,
+    "virtualBalancedMode": "Diff",
+    "multipleInputs": false
+  },
+  "/audio/samplerate": {
+    "value": 48000.0,
+    "unit": "Hz"
+  }
+}

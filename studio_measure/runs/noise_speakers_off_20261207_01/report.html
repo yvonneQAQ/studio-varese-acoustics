@@ -1,0 +1,102 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>60 秒底噪实测</title>
+<style>body{font:16px/1.65 system-ui,sans-serif;background:#f3f5f8;color:#172338;margin:0}
+main{max-width:1000px;margin:auto;padding:30px 22px}section{background:white;padding:22px;border-radius:12px;margin:20px 0}
+img{width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px;text-align:left;border-bottom:1px solid #ddd}
+.scroll{overflow:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}a{color:#2563eb}</style>
+<main><h1>背景噪声实测 · 60 秒</h1><p>2026-12-07T17:02:44-08:00 · C414 XLS / DM3</p>
+<section><h2>测量结果</h2><div class='scroll'><table><thead><tr><th>采集时长</th><th>设备</th><th>USB 输入</th><th>末次全带宽 RMS</th><th>末次带内 RMS（22.4 Hz–22.4 kHz）</th><th>末次 RTA 峰值</th><th>NC 解释范围</th></tr></thead><tbody><tr><td>60 s</td><td>Yamaha DM3</td><td>9</td><td>-54.33 dBFS</td><td>-72.45 dBFS</td><td>-47.72 dBFS</td><td>未作绝对声压校准，不判 NC</td></tr></tbody></table></div>
+<p>频谱为本轮采集期间的功率平均。表中的 RMS 和峰值是末次 RTA 数据块的读数，不是整段的 LAeq 或 Lmax。</p>
+<p>本轮未作绝对声压校准；结果包含话筒、话放和转换器的噪声，不能与手机 dBA 直接比较，也不判断 NC 是否达标。</p></section>
+<section><h2>倍频程噪声频谱</h2><img src="assets/noise.png" alt="实测倍频程噪声，单位 dBFS">
+<p>各点表示整个倍频程内的能量，低频较高不等同于存在同等幅度的窄带嗡声。</p></section>
+<section><h2>20 Hz 以下的解释范围</h2><p>灰色区域低于 C414 XLS 标注的 20 Hz–20 kHz 工作频带（<a href="https://www.akg.com/C414XLS.html">AKG 官方规格</a>）。这一部分不能直接解释为可听噪声或房间声压；若明显高于其他频段，应进一步区分气流、机械振动和测量链的极低频漂移，来源尚未确认。</p></section>
+<section><h2>现场条件与输入设置</h2><pre>{
+  &quot;conditions&quot;: &quot;用户确认：监听音箱已关闭；与音箱开启基线比较。沿用 DM3 USB 9；需保持话筒位置、指向、话放增益、门和空调状态一致，实际增益未从 DM3 自动读取。&quot;,
+  &quot;hardware&quot;: {
+    &quot;microphone&quot;: &quot;AKG C414 XLS&quot;,
+    &quot;pattern&quot;: &quot;omnidirectional&quot;,
+    &quot;interface&quot;: &quot;Yamaha DM3&quot;,
+    &quot;device_name_contains&quot;: &quot;DM3&quot;,
+    &quot;gain_note&quot;: &quot;上次用户报告话放增益 0 dB；本轮未从 DM3 读取实际增益，复测需现场核对并固定。&quot;,
+    &quot;routing_verified&quot;: false,
+    &quot;input_usb_channel&quot;: 9
+  },
+  &quot;snapshot&quot;: {
+    &quot;/audio/status&quot;: {
+      &quot;enabled&quot;: true,
+      &quot;ready&quot;: true
+    },
+    &quot;/audio/driver&quot;: {
+      &quot;driver&quot;: &quot;Java&quot;
+    },
+    &quot;/audio/samplerate&quot;: {
+      &quot;value&quot;: 48000.0,
+      &quot;unit&quot;: &quot;Hz&quot;
+    },
+    &quot;/audio/input-cal&quot;: {
+      &quot;currentInputSelection&quot;: &quot;Yamaha DM3 No name 1&quot;,
+      &quot;separateCalFileForEachInput&quot;: false,
+      &quot;inputDeviceIsCWeighted&quot;: false,
+      &quot;calDataAllInputs&quot;: {
+        &quot;calFilePath&quot;: &quot;&quot;,
+        &quot;dBFSAt94dBSPL&quot;: -22.9897,
+        &quot;fullScaleSineVrms&quot;: 1.0
+      }
+    },
+    &quot;/audio/java/input-device&quot;: {
+      &quot;device&quot;: &quot;Yamaha DM3&quot;
+    },
+    &quot;/audio/java/output-device&quot;: {
+      &quot;device&quot;: &quot;Default Device&quot;
+    },
+    &quot;/audio/java/input-channel&quot;: {
+      &quot;channel&quot;: 9
+    },
+    &quot;/audio/java/output-channel&quot;: {
+      &quot;channel&quot;: &quot;L&quot;
+    },
+    &quot;/audio/java/output-channel-mapping&quot;: {
+      &quot;mapping&quot;: [
+        {
+          &quot;index&quot;: 1,
+          &quot;hardwareChannel&quot;: 1,
+          &quot;channelLabel&quot;: &quot;L&quot;
+        },
+        {
+          &quot;index&quot;: 2,
+          &quot;hardwareChannel&quot;: 2,
+          &quot;channelLabel&quot;: &quot;R&quot;
+        }
+      ]
+    },
+    &quot;/measure/level&quot;: {
+      &quot;value&quot;: -30.0,
+      &quot;unit&quot;: &quot;dBFS&quot;
+    },
+    &quot;/measure/sweep/configuration&quot;: {
+      &quot;startFrequency&quot;: 20,
+      &quot;endFrequency&quot;: 20000,
+      &quot;length&quot;: &quot;256k&quot;,
+      &quot;fillSilenceWithDither&quot;: false
+    },
+    &quot;/rta/configuration&quot;: {
+      &quot;mode&quot;: &quot;Spectrum&quot;,
+      &quot;smoothing&quot;: &quot;None&quot;,
+      &quot;fftLength&quot;: &quot;64k&quot;,
+      &quot;window&quot;: &quot;Hann&quot;,
+      &quot;averaging&quot;: &quot;None&quot;,
+      &quot;stopAt&quot;: false,
+      &quot;stopAtValue&quot;: 100,
+      &quot;maximumOverlap&quot;: &quot;50%&quot;,
+      &quot;calcDistortionEnabled&quot;: false,
+      &quot;restartCaptureOnGeneratorChange&quot;: false,
+      &quot;stopGeneratorWithRTA&quot;: false,
+      &quot;use64BitFFT&quot;: true,
+      &quot;adjustRTALevels&quot;: false,
+      &quot;fundamentalFromSineGen&quot;: true
+    }
+  }
+}</pre></section>
+<section><h2>原始数据</h2><p><a href="before/noise.json">频谱与原始 API JSON</a> · <a href="session.json">完整会话和设置</a></p>
+<p>本轮没有播放测试音、测 IR 或生成音箱 EQ；保存的是频谱数据，不含环境声音 WAV。</p></section></main></html>

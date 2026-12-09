@@ -1,0 +1,40 @@
+{
+  "/audio/status": {
+    "enabled": true,
+    "ready": true
+  },
+  "/audio/driver": {
+    "driver": "Java"
+  },
+  "/audio/java/input-device": {
+    "device": "Default Device"
+  },
+  "/audio/java/input": {
+    "input": "Default Input"
+  },
+  "/audio/java/input-channel": {
+    "channel": 1
+  },
+  "/audio/samplerate": {
+    "value": 48000.0,
+    "unit": "Hz"
+  },
+  "/audio/input-options": {
+    "invert": false,
+    "highPass": false,
+    "virtualBalanced": false,
+    "virtualBalancedMode": "Diff",
+    "multipleInputs": false
+  },
+  "/generator/status": {
+    "enabled": true,
+    "playing": false,
+    "signal": "linearsweep",
+    "level": -30.0,
+    "levelUnit": "dBFS"
+  },
+  "/rta/status": {
+    "enabled": true,
+    "running": false
+  }
+}

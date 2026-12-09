@@ -1,0 +1,285 @@
+{
+  "source": "S1",
+  "receiver": "P1",
+  "primary_repeats": [
+    6,
+    7
+  ],
+  "primary_uuids": [
+    "46580757-9f22-4883-b50a-21aff9724394",
+    "6cfeacb7-c5ed-4919-ae05-7d953afa7042"
+  ],
+  "method": "STFT of each exported IR, aligned to its largest peak; 100 ms periodic Hann; 5 ms hop; nfft 4x window (zero padding does not improve true resolution).",
+  "spectrogram_reference": "single maximum across 60-350 Hz and 0-120 ms, repeat 7",
+  "decay_curve_reference": "each 20 Hz band normalized to its own maximum during 0-120 ms; repeats analysed separately, no waveform averaging",
+  "timing_note": "window centre relative to largest IR peak; no acquisition timing reference; approximately +/-50 ms window support; not physical flight time",
+  "interpretation_note": "not RT60; apparent persistence depends on frequency/time resolution; late-tail baseline is not a calibrated room-noise measurement",
+  "metrics_by_repeat": {
+    "6": {
+      "85": {
+        "frequency_band_hz": [
+          75,
+          95
+        ],
+        "windowed_peak_time_ms": 25.00000000000002,
+        "first_minus20_time_ms_from_ir_peak": 205.00000000000003,
+        "db_at_ms": {
+          "50": -4.3827864151345155,
+          "100": -11.638032298026996,
+          "150": -13.036220010628323,
+          "200": -19.943429632139,
+          "300": -33.35832970886863
+        },
+        "late_tail_baseline_db": -63.61822996160973
+      },
+      "125": {
+        "frequency_band_hz": [
+          115,
+          135
+        ],
+        "windowed_peak_time_ms": 25.00000000000002,
+        "first_minus20_time_ms_from_ir_peak": 135.0,
+        "db_at_ms": {
+          "50": -3.7676133195667285,
+          "100": -13.424154198200037,
+          "150": -20.399030968732383,
+          "200": -26.937780011355592,
+          "300": -39.14189627537806
+        },
+        "late_tail_baseline_db": -75.19858115667117
+      },
+      "160": {
+        "frequency_band_hz": [
+          150,
+          170
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 99.99999999999997,
+        "db_at_ms": {
+          "50": -11.058552370779344,
+          "100": -20.86598178565497,
+          "150": -29.17553894053362,
+          "200": -35.27200944465706,
+          "300": -60.789815958727544
+        },
+        "late_tail_baseline_db": -78.63070441071906
+      },
+      "190": {
+        "frequency_band_hz": [
+          180,
+          200
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 130.0,
+        "db_at_ms": {
+          "50": -5.491826703031581,
+          "100": -14.84898254177294,
+          "150": -25.718215174876406,
+          "200": -32.8131473146291,
+          "300": -59.0948060491522
+        },
+        "late_tail_baseline_db": -82.52530296143107
+      },
+      "220": {
+        "frequency_band_hz": [
+          210,
+          230
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 94.99999999999997,
+        "db_at_ms": {
+          "50": -15.981143195621321,
+          "100": -23.414864403922447,
+          "150": -31.52026211544569,
+          "200": -48.01353222674828,
+          "300": -71.3132924304073
+        },
+        "late_tail_baseline_db": -77.0783465323279
+      },
+      "250": {
+        "frequency_band_hz": [
+          240,
+          260
+        ],
+        "windowed_peak_time_ms": 0.0,
+        "first_minus20_time_ms_from_ir_peak": 99.99999999999997,
+        "db_at_ms": {
+          "50": -7.65891797378103,
+          "100": -20.340429279128614,
+          "150": -32.16554743029146,
+          "200": -40.14452023759502,
+          "300": -57.84977090707598
+        },
+        "late_tail_baseline_db": -79.9743139996155
+      }
+    },
+    "7": {
+      "85": {
+        "frequency_band_hz": [
+          75,
+          95
+        ],
+        "windowed_peak_time_ms": 25.00000000000002,
+        "first_minus20_time_ms_from_ir_peak": 200.0,
+        "db_at_ms": {
+          "50": -4.386084929871724,
+          "100": -11.664552245835825,
+          "150": -13.055108314785393,
+          "200": -20.031928085041116,
+          "300": -33.474621289068295
+        },
+        "late_tail_baseline_db": -61.81276522332708
+      },
+      "125": {
+        "frequency_band_hz": [
+          115,
+          135
+        ],
+        "windowed_peak_time_ms": 25.00000000000002,
+        "first_minus20_time_ms_from_ir_peak": 135.0,
+        "db_at_ms": {
+          "50": -3.7651049100552814,
+          "100": -13.42043128441963,
+          "150": -20.34632324729575,
+          "200": -26.890888856582432,
+          "300": -38.98731662564912
+        },
+        "late_tail_baseline_db": -76.62520963447551
+      },
+      "160": {
+        "frequency_band_hz": [
+          150,
+          170
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 99.99999999999997,
+        "db_at_ms": {
+          "50": -11.067362542036452,
+          "100": -20.819145998103625,
+          "150": -29.08737847880836,
+          "200": -35.275538547077666,
+          "300": -59.43341343174148
+        },
+        "late_tail_baseline_db": -77.88339682821996
+      },
+      "190": {
+        "frequency_band_hz": [
+          180,
+          200
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 130.0,
+        "db_at_ms": {
+          "50": -5.4563117233746805,
+          "100": -14.739703692827376,
+          "150": -25.683133728055406,
+          "200": -32.82583753633687,
+          "300": -58.949277648324255
+        },
+        "late_tail_baseline_db": -80.14638714431396
+      },
+      "220": {
+        "frequency_band_hz": [
+          210,
+          230
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 94.99999999999997,
+        "db_at_ms": {
+          "50": -16.074589396982375,
+          "100": -23.299779433598452,
+          "150": -31.335656347227395,
+          "200": -48.1498229869632,
+          "300": -70.22231185027886
+        },
+        "late_tail_baseline_db": -78.76682647760285
+      },
+      "250": {
+        "frequency_band_hz": [
+          240,
+          260
+        ],
+        "windowed_peak_time_ms": 0.0,
+        "first_minus20_time_ms_from_ir_peak": 99.99999999999997,
+        "db_at_ms": {
+          "50": -7.609058696153014,
+          "100": -20.54775536942778,
+          "150": -31.98514990061646,
+          "200": -40.05193278807695,
+          "300": -57.29328952845138
+        },
+        "late_tail_baseline_db": -79.36105965151118
+      }
+    }
+  },
+  "window_sensitivity_190_hz": {
+    "80": {
+      "6": {
+        "frequency_band_hz": [
+          180,
+          200
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 125.0,
+        "db_at_ms": {
+          "50": -6.0123461974886485,
+          "100": -16.060955728168384,
+          "150": -26.918344879950247,
+          "200": -33.181265063246315,
+          "300": -60.57117058549652
+        },
+        "late_tail_baseline_db": -82.74397522756968
+      },
+      "7": {
+        "frequency_band_hz": [
+          180,
+          200
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 125.0,
+        "db_at_ms": {
+          "50": -5.9753871122696465,
+          "100": -15.92522104045999,
+          "150": -26.893765726187855,
+          "200": -33.188344691304394,
+          "300": -60.31609942664355
+        },
+        "late_tail_baseline_db": -80.71052819127466
+      }
+    },
+    "120": {
+      "6": {
+        "frequency_band_hz": [
+          180,
+          200
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 135.0,
+        "db_at_ms": {
+          "50": -4.665686992079041,
+          "100": -13.105824336744199,
+          "150": -24.194653191017004,
+          "200": -32.14793004728306,
+          "300": -58.19357822773287
+        },
+        "late_tail_baseline_db": -82.00542193929856
+      },
+      "7": {
+        "frequency_band_hz": [
+          180,
+          200
+        ],
+        "windowed_peak_time_ms": 5.000000000000004,
+        "first_minus20_time_ms_from_ir_peak": 135.0,
+        "db_at_ms": {
+          "50": -4.6338072924926585,
+          "100": -13.023853689443454,
+          "150": -24.156029693223324,
+          "200": -32.14819856527706,
+          "300": -58.13635981364867
+        },
+        "late_tail_baseline_db": -79.48792382797029
+      }
+    }
+  }
+}

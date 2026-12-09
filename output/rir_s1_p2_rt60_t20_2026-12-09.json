@@ -1,0 +1,68 @@
+{
+  "source_data": "output/studio_rir_six_positions_2026-12-07/analysis_data.json",
+  "source": "S1",
+  "receiver": "P2",
+  "primary_repeats": [
+    1,
+    2
+  ],
+  "original_uuids": [
+    "1beadf81-5231-4f48-93b0-450bcc3eca0b",
+    "7e9a33aa-da17-4223-a3f0-e56643943c99"
+  ],
+  "bands": [
+    {
+      "octave_center_hz": 500,
+      "accepted_pair_t20_seconds": 0.22554472982547855,
+      "individual_accepted_t20_seconds": [
+        0.22613358059280406,
+        0.22495587905815304
+      ],
+      "r_squared": [
+        0.9889608991002337,
+        0.9888349749534527
+      ],
+      "acceptance": "both individual fits accepted, repeat relative difference <=20%"
+    },
+    {
+      "octave_center_hz": 1000,
+      "accepted_pair_t20_seconds": 0.12178922933625846,
+      "individual_accepted_t20_seconds": [
+        0.12132579660645541,
+        0.12225266206606153
+      ],
+      "r_squared": [
+        0.9912123801088896,
+        0.9914275755494506
+      ],
+      "acceptance": "both individual fits accepted, repeat relative difference <=20%"
+    },
+    {
+      "octave_center_hz": 2000,
+      "accepted_pair_t20_seconds": 0.12729272862447452,
+      "individual_accepted_t20_seconds": [
+        0.12678834665798278,
+        0.12779711059096627
+      ],
+      "r_squared": [
+        0.9854841491653229,
+        0.9849678317244578
+      ],
+      "acceptance": "both individual fits accepted, repeat relative difference <=20%"
+    },
+    {
+      "octave_center_hz": 4000,
+      "accepted_pair_t20_seconds": 0.12959191078787263,
+      "individual_accepted_t20_seconds": [
+        0.12985286258608944,
+        0.1293309589896558
+      ],
+      "r_squared": [
+        0.9852351598877428,
+        0.9889676976473023
+      ],
+      "acceptance": "both individual fits accepted, repeat relative difference <=20%"
+    }
+  ],
+  "note": "Replots saved screened estimates without changing fits or interpolating rejected bands. Individual acceptance includes R squared >= 0.98 and fit/noise safeguards; paired acceptance additionally requires both fits and relative repeat difference <= 20%. These project checks do not certify ISO compliance. Only the four report bands were evaluated."
+}

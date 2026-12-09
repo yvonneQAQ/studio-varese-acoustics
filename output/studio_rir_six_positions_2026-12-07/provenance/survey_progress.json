@@ -1,0 +1,105 @@
+{
+  "scope": "two sources by six receivers; engineering RIR survey",
+  "completed_pairs": [
+    {
+      "source": "S1",
+      "receiver": "P1",
+      "captures": 7,
+      "data_directory": "repeat_check_7"
+    },
+    {
+      "source": "S2",
+      "receiver": "P1",
+      "captures": 2,
+      "data_directory": "S2_P1"
+    },
+    {
+      "source": "S2",
+      "receiver": "P2",
+      "captures": 3,
+      "data_directory": "S2_P2"
+    },
+    {
+      "source": "S1",
+      "receiver": "P2",
+      "captures": 2,
+      "data_directory": "S1_P2"
+    },
+    {
+      "source": "S1",
+      "receiver": "P3",
+      "captures_saved": 3,
+      "user_reported_captures": 2,
+      "data_directory": "S1_P3",
+      "assignment_note": "All three new records preserved; latest two checked separately."
+    },
+    {
+      "source": "S2",
+      "receiver": "P3",
+      "captures_saved": 3,
+      "user_reported_captures": 2,
+      "data_directory": "S2_P3",
+      "assignment_note": "All three new records preserved; latest two checked separately."
+    },
+    {
+      "source": "S2",
+      "receiver": "P6",
+      "captures": 2,
+      "data_directory": "S2_P6"
+    },
+    {
+      "source": "S1",
+      "receiver": "P6",
+      "captures": 2,
+      "data_directory": "S1_P6"
+    },
+    {
+      "source": "S1",
+      "receiver": "P5",
+      "captures_saved": 3,
+      "user_reported_captures": 2,
+      "data_directory": "S1_P5",
+      "assignment_note": "Three new records preserved; latest two checked separately.",
+      "repeatability_status": "review_requested",
+      "repeatability_note": "Higher mid/high frequency variation than previous pairs; no source attributed."
+    },
+    {
+      "source": "S2",
+      "receiver": "P5",
+      "captures": 2,
+      "data_directory": "S2_P5"
+    },
+    {
+      "source": "S1",
+      "receiver": "P4",
+      "captures_saved": 3,
+      "user_reported_captures": 2,
+      "data_directory": "S1_P4",
+      "assignment_note": "Three new records preserved; latest two checked separately."
+    },
+    {
+      "source": "S2",
+      "receiver": "P4",
+      "captures": 2,
+      "data_directory": "S2_P4"
+    }
+  ],
+  "completed_receiver_positions": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "remaining_receiver_positions": [],
+  "total_planned_pairs": 12,
+  "next_pair": null,
+  "position_precision": "User-declared placements; coordinates proposed, not independently measured",
+  "microphone_orientation_policy_actual": "Fixed front-wall orientation, yaw 0 degrees, throughout receiver positions; omni intended, actual pattern not remotely verified.",
+  "review_pending_pairs": [
+    "S1–P5"
+  ],
+  "S1_P5_recheck_status": "deferred_by_user; preserve original data and review flag",
+  "acquisition_status": "Initial six-point by two-source coverage complete; S1P5 review remains deferred by user"
+}

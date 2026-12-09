@@ -1,0 +1,109 @@
+{
+  "frequency_hz": [
+    3.981071710586548,
+    7.962143421173096,
+    15.924286842346191,
+    31.848573684692383,
+    63.697147369384766,
+    127.39429473876953,
+    254.78858947753906,
+    509.5771789550781,
+    1019.1543579101562,
+    2038.3087158203125,
+    4076.617431640625,
+    8153.23486328125,
+    16306.4697265625
+  ],
+  "dbfs": [
+    -63.82319641113281,
+    -55.5300178527832,
+    -62.990081787109375,
+    -72.32539367675781,
+    -80.2366943359375,
+    -92.4177017211914,
+    -88.46759033203125,
+    -95.53157043457031,
+    -95.69506072998047,
+    -93.93522644042969,
+    -93.69863891601562,
+    -96.31272888183594,
+    -95.1597671508789
+  ],
+  "spl_db": null,
+  "rew_levels": {
+    "nanotime": 699672022020708,
+    "totalSamplesProcessed": 229376,
+    "rmsLevel": {
+      "value": -54.10602573272211,
+      "unit": "dBFS"
+    },
+    "rmsLevelAWeighted": {
+      "value": -86.88164015957629,
+      "unit": "dBFS"
+    },
+    "rmsLevelCWeighted": {
+      "value": -67.75681222391692,
+      "unit": "dBFS"
+    },
+    "rmsLevelInBand": {
+      "value": -71.40520135842368,
+      "unit": "dBFS"
+    },
+    "rmsLevelOutOfBand": {
+      "value": -107.92619405158356,
+      "unit": "dBFS"
+    },
+    "peakLevel": {
+      "value": -48.929635906805125,
+      "unit": "dBFS"
+    },
+    "PNC": 31,
+    "NCB": 29,
+    "NC": 27,
+    "NR": 28
+  },
+  "levels_dbfs": {
+    "nanotime": 699672022020708,
+    "totalSamplesProcessed": 229376,
+    "rmsLevel": {
+      "value": -54.10602573272211,
+      "unit": "dBFS"
+    },
+    "rmsLevelAWeighted": {
+      "value": -86.88164015957629,
+      "unit": "dBFS"
+    },
+    "rmsLevelCWeighted": {
+      "value": -67.75681222391692,
+      "unit": "dBFS"
+    },
+    "rmsLevelInBand": {
+      "value": -71.40520135842368,
+      "unit": "dBFS"
+    },
+    "rmsLevelOutOfBand": {
+      "value": -107.92619405158356,
+      "unit": "dBFS"
+    },
+    "peakLevel": {
+      "value": -48.929635906805125,
+      "unit": "dBFS"
+    },
+    "PNC": 31,
+    "NCB": 29,
+    "NC": 27,
+    "NR": 28
+  },
+  "raw_dbfs": {
+    "unit": "dBFS",
+    "nanotime": 699672022020708,
+    "totalSamplesProcessed": 229376,
+    "smoothing": "None",
+    "startFreq": 3.981071710586548,
+    "ppo": 1,
+    "magnitude": "wn9K9MJeHr3Ce/XYwpCmmsKgeTDCuNXdwrDvaMK/ECrCv2Pfwrve1sK7ZbTCwKAewr5RzQ=="
+  },
+  "raw_spl": null,
+  "duration_seconds": 5,
+  "unit": "dBFS"
+}

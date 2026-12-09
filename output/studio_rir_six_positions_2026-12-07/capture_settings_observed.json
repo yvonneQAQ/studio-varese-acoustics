@@ -1,0 +1,23 @@
+{
+  "sample_rate_hz": 48000,
+  "sweep_level_dbfs_observed": -45,
+  "sweep_start_hz": 20,
+  "sweep_end_hz": 20000,
+  "sweep_length": "256k",
+  "input_usb": 9,
+  "output_usb_by_source": {
+    "S1": 1,
+    "S2": 4
+  },
+  "rew_output_label_by_source": {
+    "S1": "L",
+    "S2": "LFE"
+  },
+  "lfe_minus_10_db": false,
+  "use_lfe_end_frequency": false,
+  "timing_reference": "No timing reference",
+  "mic_cal_file": "No cal file",
+  "soundcard_cal_file": "No cal file",
+  "microphone_orientation_protocol": "0 deg, facing front wall; physical angle not independently verified",
+  "scope": "Settings observed by API around each capture group; not a per-Start-button history or verification of DM3 physical settings."
+}

@@ -1,0 +1,68 @@
+{
+  "room": "Studio — replace with room name",
+  "api_url": "http://127.0.0.1:4735",
+  "timezone": "America/Los_Angeles",
+  "hardware": {
+    "microphone": "AKG C414 XLS",
+    "pattern": "omnidirectional",
+    "interface": "Yamaha DM3",
+    "device_name_contains": "DM3",
+    "gain_note": "填写 DM3 话放增益、trim、输入端口；前后测量保持不变",
+    "routing_verified": false
+  },
+  "calibration": {
+    "spl_verified": false,
+    "spl_reference": "",
+    "mic_response_verified": false,
+    "noise_floor_verified": false,
+    "notes": "未校准时仅报告 dBFS 相对噪声，不判 NC 达标"
+  },
+  "points": [
+    "P1"
+  ],
+  "speakers": [
+    {
+      "name": "L",
+      "output_channel": "L"
+    },
+    {
+      "name": "R",
+      "output_channel": "R"
+    }
+  ],
+  "noise_seconds": 60,
+  "noise_position": "P1",
+  "repeats": 2,
+  "sweep": {
+    "start_hz": 60,
+    "end_hz": 16000,
+    "level_dbfs": -30,
+    "timeout_seconds": 120
+  },
+  "eq": {
+    "min_hz": 60,
+    "max_hz": 300,
+    "max_filters": 3,
+    "max_cut_db": 6,
+    "min_peak_db": 3,
+    "min_q": 0.7,
+    "max_q": 6,
+    "target_tilt_db_per_octave": 0,
+    "tolerance_db": 4,
+    "reference_band_hz": [
+      300,
+      1000
+    ]
+  },
+  "notes": "声学条件：填写门、空调、家具、温湿度；测点请用胶带定位。EQ 仅用于监听输出。",
+  "room_dimensions": {
+    "width_m": 5.08,
+    "length_m": 6.096,
+    "height_m": 2.54,
+    "width_inches": 200,
+    "length_inches": 240,
+    "height_inches": 100,
+    "volume_m3": 78.65790720000001,
+    "source": "用户现场提供：200 × 240 inch，高 100 inch；按宽、长、高记录"
+  }
+}

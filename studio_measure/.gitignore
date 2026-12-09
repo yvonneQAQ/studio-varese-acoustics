@@ -1,0 +1,5 @@
+/.venv/
+/.local/
+/config.local.json
+/.mplconfig/
+*.egg-info/

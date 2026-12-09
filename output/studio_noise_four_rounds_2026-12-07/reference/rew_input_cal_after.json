@@ -1,0 +1,10 @@
+{
+  "currentInputSelection": "Yamaha DM3 No name 1",
+  "separateCalFileForEachInput": false,
+  "inputDeviceIsCWeighted": false,
+  "calDataAllInputs": {
+    "calFilePath": "",
+    "dBFSAt94dBSPL": -17.329072467035076,
+    "fullScaleSineVrms": 1.0
+  }
+}

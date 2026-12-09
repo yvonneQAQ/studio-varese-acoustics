@@ -1,0 +1,104 @@
+{
+  "source": "S1",
+  "receiver": "P1",
+  "primary_repeats": [
+    6,
+    7
+  ],
+  "primary_uuids": [
+    "46580757-9f22-4883-b50a-21aff9724394",
+    "6cfeacb7-c5ed-4919-ae05-7d953afa7042"
+  ],
+  "impulse": "Full exported IR, signed amplitude divided by each record absolute maximum, aligned to that maximum.",
+  "etc": "4th-order Butterworth 100 Hz-10 kHz bandpass, zero-phase sosfiltfilt of full IR; squared Hilbert envelope averaged over 7 samples (0.146 ms at 48 kHz); 10 log10 power; re-referenced to envelope maximum within -1 to +3 ms of raw IR maximum.",
+  "display_range_ms": [
+    -1,
+    50
+  ],
+  "events": [
+    {
+      "label": "A",
+      "search_window_ms": [
+        2.1,
+        2.9
+      ],
+      "repeat_values": [
+        {
+          "repeat": 6,
+          "delay_ms_from_largest_peak": 2.520833333333333,
+          "relative_envelope_db": -16.903912410731664
+        },
+        {
+          "repeat": 7,
+          "delay_ms_from_largest_peak": 2.520833333333333,
+          "relative_envelope_db": -16.92668405130076
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "search_window_ms": [
+        4.1,
+        4.95
+      ],
+      "repeat_values": [
+        {
+          "repeat": 6,
+          "delay_ms_from_largest_peak": 4.583333333333333,
+          "relative_envelope_db": -13.442285405288608
+        },
+        {
+          "repeat": 7,
+          "delay_ms_from_largest_peak": 4.583333333333333,
+          "relative_envelope_db": -13.455931538507542
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "search_window_ms": [
+        13.3,
+        14.1
+      ],
+      "repeat_values": [
+        {
+          "repeat": 6,
+          "delay_ms_from_largest_peak": 13.708333333333332,
+          "relative_envelope_db": -20.800365963751688
+        },
+        {
+          "repeat": 7,
+          "delay_ms_from_largest_peak": 13.708333333333332,
+          "relative_envelope_db": -20.75615093460693
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "search_window_ms": [
+        20.0,
+        20.9
+      ],
+      "repeat_values": [
+        {
+          "repeat": 6,
+          "delay_ms_from_largest_peak": 20.4375,
+          "relative_envelope_db": -19.573960704540013
+        },
+        {
+          "repeat": 7,
+          "delay_ms_from_largest_peak": 20.4375,
+          "relative_envelope_db": -19.504361821026528
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No absolute timing reference; all delays relative to largest raw IR peak.",
+    "Largest peak is a plotting reference, not independently confirmed direct arrival.",
+    "Band-limited ETC levels depend on filtering and smoothing and are not an exact REW GUI rendering.",
+    "Peaks include room, loudspeaker and signal-chain effects; not all are proven individual wall reflections.",
+    "No physical geometry or wall attribution inferred. No acceptance thresholds applied.",
+    "The survey postpeak summary searched 5-50 ms; this plot additionally shows the 4.58 ms peak outside that earlier search interval."
+  ]
+}

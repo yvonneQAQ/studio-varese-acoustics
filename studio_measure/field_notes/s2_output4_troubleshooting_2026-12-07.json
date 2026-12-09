@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "issue": "User reports S2 silent and purple-looking Ableton meter; says S2 uses DM3 channel 4.",
+  "observed_live_version": "Live 12 Suite",
+  "observed_project": "testing8channesl",
+  "audio_device": "Yamaha DM3 (18 In, 18 Out)",
+  "sample_rate_hz": 48000,
+  "live_track_4": {
+    "name": "ARP pink",
+    "audio_to": "Ext. Out",
+    "mono_output_channel": 4,
+    "monitor": "Off",
+    "track_activator": true,
+    "fader_db": 0,
+    "selected_clip_gain_db": -30.8
+  },
+  "found": "Mono outputs 3 & 4 disabled in Live Output Config. Output label 4 was greyed out.",
+  "change": "Enabled only 3 & 4 Mono Outputs and accepted Output Config; output 4 label became active.",
+  "playback_started_by_assistant": false,
+  "physical_s2_output_verified_audible": false,
+  "rew_s2_output_status": "Not changed yet; candidate USB output 4 needs audible confirmation.",
+  "note": "Prior survey assumes one physical loudspeaker moved between two locations, both using USB1. User is now testing S2 via output 4; verify actual hardware arrangement before using the survey routing.",
+  "rew_hardware_usb4_label": "LFE",
+  "rew_lfe_settings_readonly": {
+    "/measure/lfe-minus-10-db": false,
+    "/measure/use-lfe-end-frequency": false,
+    "/measure/lfe-end-frequency": 320
+  },
+  "required_before_s2_rir": "Treat USB4 as a full-range LYD7 output, not a subwoofer. Verify or disable LFE-specific sweep frequency and level settings before measuring.",
+  "user_retest": "Still silent after enabling Live mono outputs 3 & 4.",
+  "next_required_observation": "While USB4 test track plays, does DM3 CH4 show an input level?",
+  "user_console_observations": {
+    "CH3": "meter moves but no audible speaker output",
+    "CH4": "meter does not move and no audible output"
+  },
+  "pending_observations": [
+    "CH4 INPUT PATCH source (USB4 or IN4 or other)",
+    "Actual OMNI OUT connector used for S2"
+  ]
+}

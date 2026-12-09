@@ -1,0 +1,19 @@
+{
+  "rta_configuration_restored": true,
+  "rta_configuration": {
+    "mode": "Spectrum",
+    "smoothing": "None",
+    "fftLength": "64k",
+    "window": "Hann",
+    "averaging": "None",
+    "stopAt": false,
+    "stopAtValue": 100,
+    "maximumOverlap": "50%",
+    "calcDistortionEnabled": false,
+    "restartCaptureOnGeneratorChange": false,
+    "stopGeneratorWithRTA": false,
+    "use64BitFFT": true,
+    "adjustRTALevels": false,
+    "fundamentalFromSineGen": true
+  }
+}

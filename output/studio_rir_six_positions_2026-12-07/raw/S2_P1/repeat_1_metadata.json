@@ -1,0 +1,209 @@
+{
+  "measurement": {
+    "title": "LFE 房间整体的混响、反射及空间差异\t2 个声源位置 ×",
+    "notes": "",
+    "date": "2026-Dec-07 19:01:10",
+    "uuid": "aebe8403-ad7b-4ad3-bfe4-e99e582754c3",
+    "startFreq": 20.141602,
+    "endFreq": 19999.879,
+    "inverted": false,
+    "sampleRate": 48000.0,
+    "rewVersion": "V5.40 beta 155",
+    "timingReference": "No timing reference",
+    "signalToNoisedB": 22.60817726004803,
+    "splOffsetdB": 114.33937246703508,
+    "alignSPLOffsetdB": 0.0,
+    "cumulativeIRShiftSeconds": 0.0,
+    "clockAdjustmentPPM": 0.0,
+    "timeOfIRStartSeconds": -0.000125,
+    "timeOfIRPeakSeconds": 0.0,
+    "micCalPath": "No cal file",
+    "soundcardCalPath": "No cal file",
+    "colour": 14027520,
+    "onOverlay": true
+  },
+  "ir_metadata": {
+    "unit": "percent",
+    "startTime": -1.0000000043766404,
+    "sampleInterval": 2.0833333333333333e-05,
+    "sampleRate": 48000.0,
+    "timingReference": "No timing reference",
+    "runnerConversion": "Percent / 100 -> linear fraction; no extra normalisation"
+  },
+  "conditions": {
+    "source": "S2",
+    "receiver": "P1",
+    "input_usb": 9,
+    "output_usb": 4,
+    "output_rew_label": "LFE",
+    "baseline_measurement_uuids": [
+      "520cba0b-7ac6-4cf6-8ece-1006504ce364",
+      "c28a4c50-72f8-495d-a226-a65f8884826b",
+      "4e0a5922-6ccf-44c2-91a8-6df9f4349ffe",
+      "59f4c67a-d0c7-47ec-ab5f-ffd4396e6967",
+      "e4ca3944-37b3-4003-8d9d-c2a0da8a99b3",
+      "46580757-9f22-4883-b50a-21aff9724394",
+      "6cfeacb7-c5ed-4919-ae05-7d953afa7042"
+    ],
+    "settings_before": {
+      "/audio/status": {
+        "enabled": true,
+        "ready": true
+      },
+      "/audio/driver": {
+        "driver": "Java"
+      },
+      "/audio/samplerate": {
+        "value": 48000.0,
+        "unit": "Hz"
+      },
+      "/audio/input-cal": {
+        "currentInputSelection": "Yamaha DM3 No name 1",
+        "separateCalFileForEachInput": false,
+        "inputDeviceIsCWeighted": false,
+        "calDataAllInputs": {
+          "calFilePath": "",
+          "dBFSAt94dBSPL": -17.329072467035076,
+          "fullScaleSineVrms": 1.0
+        }
+      },
+      "/audio/java/input-device": {
+        "device": "Yamaha DM3"
+      },
+      "/audio/java/output-device": {
+        "device": "Yamaha DM3"
+      },
+      "/audio/java/input-channel": {
+        "channel": 9
+      },
+      "/audio/java/output-channel": {
+        "channel": "LFE"
+      },
+      "/audio/java/output-channel-mapping": {
+        "mapping": [
+          {
+            "index": 1,
+            "hardwareChannel": 1,
+            "channelLabel": "L"
+          },
+          {
+            "index": 2,
+            "hardwareChannel": 2,
+            "channelLabel": "R"
+          },
+          {
+            "index": 3,
+            "hardwareChannel": 3,
+            "channelLabel": "C"
+          },
+          {
+            "index": 4,
+            "hardwareChannel": 4,
+            "channelLabel": "LFE"
+          },
+          {
+            "index": 5,
+            "hardwareChannel": 5,
+            "channelLabel": "BL"
+          },
+          {
+            "index": 6,
+            "hardwareChannel": 6,
+            "channelLabel": "BR"
+          },
+          {
+            "index": 7,
+            "hardwareChannel": 7,
+            "channelLabel": "SL"
+          },
+          {
+            "index": 8,
+            "hardwareChannel": 8,
+            "channelLabel": "SR"
+          },
+          {
+            "index": 9,
+            "hardwareChannel": 9,
+            "channelLabel": "Lss"
+          },
+          {
+            "index": 10,
+            "hardwareChannel": 10,
+            "channelLabel": "Rss"
+          },
+          {
+            "index": 11,
+            "hardwareChannel": 11,
+            "channelLabel": "Ltf"
+          },
+          {
+            "index": 12,
+            "hardwareChannel": 12,
+            "channelLabel": "Rtf"
+          },
+          {
+            "index": 13,
+            "hardwareChannel": 13,
+            "channelLabel": "Lts"
+          },
+          {
+            "index": 14,
+            "hardwareChannel": 14,
+            "channelLabel": "Rts"
+          },
+          {
+            "index": 15,
+            "hardwareChannel": 15,
+            "channelLabel": "Ltr"
+          },
+          {
+            "index": 16,
+            "hardwareChannel": 16,
+            "channelLabel": "Rtr"
+          },
+          {
+            "index": 17,
+            "hardwareChannel": 17,
+            "channelLabel": "Ref"
+          },
+          {
+            "index": 18,
+            "hardwareChannel": 18,
+            "channelLabel": "Ext1"
+          }
+        ]
+      },
+      "/measure/level": {
+        "value": -45.0,
+        "unit": "dBFS"
+      },
+      "/measure/sweep/configuration": {
+        "startFrequency": 20,
+        "endFrequency": 20000,
+        "length": "256k",
+        "fillSilenceWithDither": false
+      },
+      "/rta/configuration": {
+        "mode": "Spectrum",
+        "smoothing": "None",
+        "fftLength": "64k",
+        "window": "Hann",
+        "averaging": "None",
+        "stopAt": false,
+        "stopAtValue": 100,
+        "maximumOverlap": "50%",
+        "calcDistortionEnabled": false,
+        "restartCaptureOnGeneratorChange": false,
+        "stopGeneratorWithRTA": false,
+        "use64BitFFT": true,
+        "adjustRTALevels": false,
+        "fundamentalFromSineGen": true
+      }
+    },
+    "lfe_minus_10_db": false,
+    "use_lfe_end_frequency": false,
+    "orientation": "Keep P1 microphone orientation unchanged from S1–P1: front wall, yaw 0 deg.",
+    "status": "ready_for_user_started_sweep",
+    "planned_independent_repeats": 2
+  }
+}

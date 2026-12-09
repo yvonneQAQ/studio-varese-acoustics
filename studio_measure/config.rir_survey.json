@@ -1,0 +1,88 @@
+{
+  "room": "Studio — replace with room name",
+  "api_url": "http://127.0.0.1:4735",
+  "timezone": "America/Los_Angeles",
+  "hardware": {
+    "microphone": "AKG C414 XLS",
+    "pattern": "omnidirectional",
+    "interface": "Yamaha DM3",
+    "device_name_contains": "DM3",
+    "gain_note": "用户较早报告增益0dB；实测前要求保持话放/trim/推子和处理不变，软件未读取DM3实体增益。",
+    "routing_verified": true,
+    "input_usb_channel": 9
+  },
+  "calibration": {
+    "spl_verified": false,
+    "spl_reference": "",
+    "mic_response_verified": false,
+    "noise_floor_verified": false,
+    "notes": "未校准时仅报告 dBFS 相对噪声，不判 NC 达标",
+    "phone_reference_estimate": {
+      "status": "provisional",
+      "applied_to_rew": true,
+      "valid_usb_input": 9,
+      "sample_rate_hz": 48000,
+      "offset_db": 111.32907246703508,
+      "reference_dba": 64.2,
+      "record": "studio_measure/runs/phone_nc_estimate_20261207_01/phone_reference.json",
+      "note": "仅在话筒、指向和增益不变时有效；不等于已核实绝对声压或 NC 达标。"
+    }
+  },
+  "points": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "speakers": [
+    {
+      "name": "S1",
+      "output_channel": "L",
+      "hardware_usb_output": 1
+    },
+    {
+      "name": "S2",
+      "output_channel": "LFE",
+      "hardware_usb_output": 4
+    }
+  ],
+  "noise_seconds": 60,
+  "noise_position": "P1",
+  "repeats": 2,
+  "sweep": {
+    "start_hz": 60,
+    "end_hz": 16000,
+    "level_dbfs": -60,
+    "timeout_seconds": 60
+  },
+  "eq": {
+    "min_hz": 60,
+    "max_hz": 300,
+    "max_filters": 3,
+    "max_cut_db": 6,
+    "min_peak_db": 3,
+    "min_q": 0.7,
+    "max_q": 6,
+    "target_tilt_db_per_octave": 0,
+    "tolerance_db": 4,
+    "reference_band_hz": [
+      300,
+      1000
+    ]
+  },
+  "notes": "两只音箱已由用户报告就位。每个麦位每只音箱独立扫频两次，单独保存；逐点人工移动话筒。",
+  "room_dimensions": {
+    "width_m": 5.08,
+    "length_m": 6.096,
+    "height_m": 2.54,
+    "width_inches": 200,
+    "length_inches": 240,
+    "height_inches": 100,
+    "volume_m3": 78.65790720000001,
+    "source": "用户现场提供：200 × 240 inch，高 100 inch；按宽、长、高记录"
+  },
+  "measurement_scope": "rir_survey",
+  "survey_plan": "field_notes/rir_survey_plan_2026-12-07.json"
+}

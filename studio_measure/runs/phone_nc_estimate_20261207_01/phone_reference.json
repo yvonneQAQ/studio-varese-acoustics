@@ -1,0 +1,175 @@
+{
+  "kind": "phone_provisional",
+  "phone": "iPhone 17 Pro",
+  "app": "NIOSH SLM",
+  "phone_reference_dba": 64.2,
+  "reference_frequency_hz": 1000,
+  "stable_plateau": {
+    "start_seconds": 4.042264665942639,
+    "end_seconds": 12.109096249914728,
+    "samples": 9,
+    "spread_db": 0.06416059821249576,
+    "a_weighted_dbfs": -47.12907246703508
+  },
+  "spl_minus_dbfs_offset_db": 111.32907246703508,
+  "dBFSAt94dBSPL": -17.329072467035076,
+  "tone_source": "studio_measure/runs/phone_calibration_setup_20261207/tone04_minus60",
+  "tone_input_snapshot": {
+    "/audio/status": {
+      "enabled": true,
+      "ready": true
+    },
+    "/audio/driver": {
+      "driver": "Java"
+    },
+    "/audio/samplerate": {
+      "value": 48000.0,
+      "unit": "Hz"
+    },
+    "/audio/input-cal": {
+      "currentInputSelection": "Yamaha DM3 No name 1",
+      "separateCalFileForEachInput": false,
+      "inputDeviceIsCWeighted": false,
+      "calDataAllInputs": {
+        "calFilePath": "",
+        "dBFSAt94dBSPL": -22.9897,
+        "fullScaleSineVrms": 1.0
+      }
+    },
+    "/audio/java/input-device": {
+      "device": "Yamaha DM3"
+    },
+    "/audio/java/output-device": {
+      "device": "Yamaha DM3"
+    },
+    "/audio/java/input-channel": {
+      "channel": 9
+    },
+    "/audio/java/output-channel": {
+      "channel": "L"
+    },
+    "/audio/java/output-channel-mapping": {
+      "mapping": [
+        {
+          "index": 1,
+          "hardwareChannel": 1,
+          "channelLabel": "L"
+        },
+        {
+          "index": 2,
+          "hardwareChannel": 2,
+          "channelLabel": "R"
+        },
+        {
+          "index": 3,
+          "hardwareChannel": 3,
+          "channelLabel": "C"
+        },
+        {
+          "index": 4,
+          "hardwareChannel": 4,
+          "channelLabel": "LFE"
+        },
+        {
+          "index": 5,
+          "hardwareChannel": 5,
+          "channelLabel": "BL"
+        },
+        {
+          "index": 6,
+          "hardwareChannel": 6,
+          "channelLabel": "BR"
+        },
+        {
+          "index": 7,
+          "hardwareChannel": 7,
+          "channelLabel": "SL"
+        },
+        {
+          "index": 8,
+          "hardwareChannel": 8,
+          "channelLabel": "SR"
+        },
+        {
+          "index": 9,
+          "hardwareChannel": 9,
+          "channelLabel": "Lss"
+        },
+        {
+          "index": 10,
+          "hardwareChannel": 10,
+          "channelLabel": "Rss"
+        },
+        {
+          "index": 11,
+          "hardwareChannel": 11,
+          "channelLabel": "Ltf"
+        },
+        {
+          "index": 12,
+          "hardwareChannel": 12,
+          "channelLabel": "Rtf"
+        },
+        {
+          "index": 13,
+          "hardwareChannel": 13,
+          "channelLabel": "Lts"
+        },
+        {
+          "index": 14,
+          "hardwareChannel": 14,
+          "channelLabel": "Rts"
+        },
+        {
+          "index": 15,
+          "hardwareChannel": 15,
+          "channelLabel": "Ltr"
+        },
+        {
+          "index": 16,
+          "hardwareChannel": 16,
+          "channelLabel": "Rtr"
+        },
+        {
+          "index": 17,
+          "hardwareChannel": 17,
+          "channelLabel": "Ref"
+        },
+        {
+          "index": 18,
+          "hardwareChannel": 18,
+          "channelLabel": "Ext1"
+        }
+      ]
+    },
+    "/measure/level": {
+      "value": -30.0,
+      "unit": "dBFS"
+    },
+    "/measure/sweep/configuration": {
+      "startFrequency": 20,
+      "endFrequency": 20000,
+      "length": "256k",
+      "fillSilenceWithDither": false
+    },
+    "/rta/configuration": {
+      "mode": "Spectrum",
+      "smoothing": "None",
+      "fftLength": "64k",
+      "window": "Hann",
+      "averaging": "None",
+      "stopAt": false,
+      "stopAtValue": 100,
+      "maximumOverlap": "50%",
+      "calcDistortionEnabled": false,
+      "restartCaptureOnGeneratorChange": false,
+      "stopGeneratorWithRTA": false,
+      "use64BitFFT": true,
+      "adjustRTALevels": false,
+      "fundamentalFromSineGen": true
+    }
+  },
+  "absolute_accuracy_verified": false,
+  "noise_floor_verified": false,
+  "uncertainty": "手机绝对误差、话筒频响、两支麦克风位置差和测量链自噪未量化。"
+}

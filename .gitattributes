@@ -1,0 +1,8 @@
+# Keep the exact archived bytes even with a contributor's autocrlf setting.
+* -text
+*.pdf binary
+*.npz binary
+*.wav binary
+*.png binary
+*.mdat binary
+*.zip binary

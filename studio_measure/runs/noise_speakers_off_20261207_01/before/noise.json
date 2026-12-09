@@ -1,0 +1,120 @@
+{
+  "frequency_hz": [
+    3.981071710586548,
+    7.962143421173096,
+    15.924286842346191,
+    31.848573684692383,
+    63.697147369384766,
+    127.39429473876953,
+    254.78858947753906,
+    509.5771789550781,
+    1019.1543579101562,
+    2038.3087158203125,
+    4076.617431640625,
+    8153.23486328125,
+    16306.4697265625
+  ],
+  "dbfs": [
+    -59.09684753417969,
+    -57.86583709716797,
+    -63.11412048339844,
+    -73.58740234375,
+    -79.2616958618164,
+    -92.509765625,
+    -98.27790832519531,
+    -102.1141586303711,
+    -102.47709655761719,
+    -103.86132049560547,
+    -102.90911102294922,
+    -100.77719116210938,
+    -99.0423583984375
+  ],
+  "spl_db": null,
+  "rew_levels": {
+    "nanotime": 700123490313125,
+    "totalSamplesProcessed": 2850816,
+    "rmsLevel": {
+      "value": -54.33078557270406,
+      "unit": "dBFS"
+    },
+    "rmsLevelAWeighted": {
+      "value": -94.52224684830992,
+      "unit": "dBFS"
+    },
+    "rmsLevelCWeighted": {
+      "value": -68.89672438295433,
+      "unit": "dBFS"
+    },
+    "rmsLevelInBand": {
+      "value": -72.44567307925129,
+      "unit": "dBFS"
+    },
+    "rmsLevelOutOfBand": {
+      "value": -108.62151719019184,
+      "unit": "dBFS"
+    },
+    "peakLevel": {
+      "value": -47.71766787253175,
+      "unit": "dBFS"
+    },
+    "PNC": 24,
+    "NCB": 25,
+    "NC": 21,
+    "NR": 23
+  },
+  "levels_dbfs": {
+    "nanotime": 700123490313125,
+    "totalSamplesProcessed": 2850816,
+    "rmsLevel": {
+      "value": -54.33078557270406,
+      "unit": "dBFS"
+    },
+    "rmsLevelAWeighted": {
+      "value": -94.52224684830992,
+      "unit": "dBFS"
+    },
+    "rmsLevelCWeighted": {
+      "value": -68.89672438295433,
+      "unit": "dBFS"
+    },
+    "rmsLevelInBand": {
+      "value": -72.44567307925129,
+      "unit": "dBFS"
+    },
+    "rmsLevelOutOfBand": {
+      "value": -108.62151719019184,
+      "unit": "dBFS"
+    },
+    "peakLevel": {
+      "value": -47.71766787253175,
+      "unit": "dBFS"
+    },
+    "PNC": 24,
+    "NCB": 25,
+    "NC": 21,
+    "NR": 23
+  },
+  "raw_dbfs": {
+    "unit": "dBFS",
+    "nanotime": 700123490313125,
+    "totalSamplesProcessed": 2850816,
+    "smoothing": "None",
+    "startFreq": 3.981071710586548,
+    "ppo": 1,
+    "magnitude": "wmxjLMJndp7CfHTcwpMswMKehf3CuQUAwsSOSsLMOnPCzPRGws+4/8LN0XfCyY3swsYVsA=="
+  },
+  "raw_spl": null,
+  "duration_seconds": 60,
+  "unit": "dBFS",
+  "analysis": {
+    "nc_estimate": null,
+    "target_nc": 20,
+    "meets_target": null,
+    "nc_status": "未作绝对声压校准，不判 NC",
+    "rms_level": -54.33078557270406,
+    "rms_unit": "dBFS",
+    "peak_dbfs": -47.71766787253175,
+    "quality_ok": true,
+    "note": "NC 取自 REW 的倍频程评级；这份报告不构成标准符合性认证。"
+  }
+}

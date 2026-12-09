@@ -1,0 +1,36 @@
+{
+  "status": "awaiting_physical_position_record",
+  "purpose": "用户希望测房间 IR；先建立可摆放的点位图，再在现场对应后采集。",
+  "speaker": {
+    "model": "Dynaudio LYD 7",
+    "source": "user_confirmed",
+    "usb_output": 1
+  },
+  "microphone": {
+    "model": "AKG C414 XLS",
+    "usb_input": 9
+  },
+  "sample_rate_hz": 48000,
+  "room_inches": {
+    "width": 200,
+    "length": 240,
+    "height": 100
+  },
+  "layout_fragment": "output/room-ir-survey.html",
+  "layout_schema": "room-ir-survey/v1",
+  "layout_origin": "front-left-floor",
+  "layout_default_is_measured": false,
+  "rir_measurement_count": 0,
+  "playback_started_for_rir": false,
+  "physical_source_and_mic_coordinates": null,
+  "note": "不要用图中示例坐标追填前四轮底噪。用户尚未提供现场位置/高度；图上保存不代表完成声学采集。LYD 7 距离/角度使用厂家声轴参考点（高低音单元边界之间的中点）。",
+  "next": "收到点位记录并确认现场就绪后，保持增益与音箱设置固定。先以约 -55 dBFS 低电平试扫并检查信噪比；不能直接使用原先 -30 dBFS 默认值。每个有效点位作两次独立扫频。API 自动触发需要核实 Pro；不可用时走正常 REW 界面。",
+  "noise_report": "output/pdf/studio_noise_four_rounds_2026-12-07.pdf",
+  "noise_data_package": "output/studio_noise_four_rounds_2026-12-07.zip",
+  "proposed_plan": "studio_measure/field_notes/rir_survey_plan_2026-12-07.json",
+  "source_position_count": 2,
+  "microphone_position_count": 6,
+  "independent_repeats": 2,
+  "planned_sweep_count": 24,
+  "preferred_display_unit": "inch"
+}

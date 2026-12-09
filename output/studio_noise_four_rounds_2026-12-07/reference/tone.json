@@ -1,0 +1,755 @@
+{
+  "started": "2026-12-07T17:18:47-08:00",
+  "level_dbfs": -60.0,
+  "frequency_hz": 1000,
+  "requested_seconds": 20.0,
+  "snapshot": {
+    "/audio/status": {
+      "enabled": true,
+      "ready": true
+    },
+    "/audio/driver": {
+      "driver": "Java"
+    },
+    "/audio/samplerate": {
+      "value": 48000.0,
+      "unit": "Hz"
+    },
+    "/audio/input-cal": {
+      "currentInputSelection": "Yamaha DM3 No name 1",
+      "separateCalFileForEachInput": false,
+      "inputDeviceIsCWeighted": false,
+      "calDataAllInputs": {
+        "calFilePath": "",
+        "dBFSAt94dBSPL": -22.9897,
+        "fullScaleSineVrms": 1.0
+      }
+    },
+    "/audio/java/input-device": {
+      "device": "Yamaha DM3"
+    },
+    "/audio/java/output-device": {
+      "device": "Yamaha DM3"
+    },
+    "/audio/java/input-channel": {
+      "channel": 9
+    },
+    "/audio/java/output-channel": {
+      "channel": "L"
+    },
+    "/audio/java/output-channel-mapping": {
+      "mapping": [
+        {
+          "index": 1,
+          "hardwareChannel": 1,
+          "channelLabel": "L"
+        },
+        {
+          "index": 2,
+          "hardwareChannel": 2,
+          "channelLabel": "R"
+        },
+        {
+          "index": 3,
+          "hardwareChannel": 3,
+          "channelLabel": "C"
+        },
+        {
+          "index": 4,
+          "hardwareChannel": 4,
+          "channelLabel": "LFE"
+        },
+        {
+          "index": 5,
+          "hardwareChannel": 5,
+          "channelLabel": "BL"
+        },
+        {
+          "index": 6,
+          "hardwareChannel": 6,
+          "channelLabel": "BR"
+        },
+        {
+          "index": 7,
+          "hardwareChannel": 7,
+          "channelLabel": "SL"
+        },
+        {
+          "index": 8,
+          "hardwareChannel": 8,
+          "channelLabel": "SR"
+        },
+        {
+          "index": 9,
+          "hardwareChannel": 9,
+          "channelLabel": "Lss"
+        },
+        {
+          "index": 10,
+          "hardwareChannel": 10,
+          "channelLabel": "Rss"
+        },
+        {
+          "index": 11,
+          "hardwareChannel": 11,
+          "channelLabel": "Ltf"
+        },
+        {
+          "index": 12,
+          "hardwareChannel": 12,
+          "channelLabel": "Rtf"
+        },
+        {
+          "index": 13,
+          "hardwareChannel": 13,
+          "channelLabel": "Lts"
+        },
+        {
+          "index": 14,
+          "hardwareChannel": 14,
+          "channelLabel": "Rts"
+        },
+        {
+          "index": 15,
+          "hardwareChannel": 15,
+          "channelLabel": "Ltr"
+        },
+        {
+          "index": 16,
+          "hardwareChannel": 16,
+          "channelLabel": "Rtr"
+        },
+        {
+          "index": 17,
+          "hardwareChannel": 17,
+          "channelLabel": "Ref"
+        },
+        {
+          "index": 18,
+          "hardwareChannel": 18,
+          "channelLabel": "Ext1"
+        }
+      ]
+    },
+    "/measure/level": {
+      "value": -30.0,
+      "unit": "dBFS"
+    },
+    "/measure/sweep/configuration": {
+      "startFrequency": 20,
+      "endFrequency": 20000,
+      "length": "256k",
+      "fillSilenceWithDither": false
+    },
+    "/rta/configuration": {
+      "mode": "Spectrum",
+      "smoothing": "None",
+      "fftLength": "64k",
+      "window": "Hann",
+      "averaging": "None",
+      "stopAt": false,
+      "stopAtValue": 100,
+      "maximumOverlap": "50%",
+      "calcDistortionEnabled": false,
+      "restartCaptureOnGeneratorChange": false,
+      "stopGeneratorWithRTA": false,
+      "use64BitFFT": true,
+      "adjustRTALevels": false,
+      "fundamentalFromSineGen": true
+    }
+  },
+  "level_samples": [
+    {
+      "elapsed_seconds": 0.0008483749115839601,
+      "nanotime": 700812883772666,
+      "totalSamplesProcessed": 950272,
+      "rmsLevel": {
+        "value": -52.497762808821136,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -74.69237764497008,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -61.04217223698748,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -61.23935085557207,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -100.73236828205398,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.36486834566254,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 1.0106938329990953,
+      "nanotime": 700812883772666,
+      "totalSamplesProcessed": 950272,
+      "rmsLevel": {
+        "value": -52.497762808821136,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -74.69237764497008,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -61.04217223698748,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -61.23935085557207,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -100.73236828205398,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.36486834566254,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 2.022742082946934,
+      "nanotime": 701024577085750,
+      "totalSamplesProcessed": 98304,
+      "rmsLevel": {
+        "value": -46.230236302983776,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.27667189787677,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.24035965558673,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.26539434647644,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.12335828974098,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -41.28298662212434,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 3.0318121659802273,
+      "nanotime": 701025260265791,
+      "totalSamplesProcessed": 131072,
+      "rmsLevel": {
+        "value": -46.16279059287372,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.15397616411362,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.11415820526071,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.14362667368132,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.79558353379292,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -41.28298662212434,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 4.042264665942639,
+      "nanotime": 701025943311166,
+      "totalSamplesProcessed": 163840,
+      "rmsLevel": {
+        "value": -46.61423922893246,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.120446021308254,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.098810081306844,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.10784996488048,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.50140060170213,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -41.70701865940447,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 5.051444915938191,
+      "nanotime": 701027305052416,
+      "totalSamplesProcessed": 229376,
+      "rmsLevel": {
+        "value": -46.60355389449002,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.092214079378905,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.07471381825857,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.07958822098507,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.55313032644456,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -41.652242484084844,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 6.061347833019681,
+      "nanotime": 701027985497041,
+      "totalSamplesProcessed": 262144,
+      "rmsLevel": {
+        "value": -46.44014169137988,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.10569332053031,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.07913861412463,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.094779377966454,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.45060071753213,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.608050541391904,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 7.066952249966562,
+      "nanotime": 701029354131666,
+      "totalSamplesProcessed": 327680,
+      "rmsLevel": {
+        "value": -46.521760073414015,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.15059414031546,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.114912981964764,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.1364489239774,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.46890814132689,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.22221489725041,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 8.075445791007951,
+      "nanotime": 701030034688541,
+      "totalSamplesProcessed": 360448,
+      "rmsLevel": {
+        "value": -46.13411496538289,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.1563746775914,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.114326759874,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.14348189176856,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.97127654986167,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.17699766988913,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 9.084127082955092,
+      "nanotime": 701031397844750,
+      "totalSamplesProcessed": 425984,
+      "rmsLevel": {
+        "value": -46.6464257401865,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.14460995168577,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.12290233323233,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.12283923282418,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.449976850886,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.146452799918954,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 10.091983290971257,
+      "nanotime": 701032079746458,
+      "totalSamplesProcessed": 458752,
+      "rmsLevel": {
+        "value": -46.29705215928511,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.14677513784172,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.11914498791488,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.135419908345426,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.94207457151997,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.146452799918954,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 11.10002116591204,
+      "nanotime": 701033447003500,
+      "totalSamplesProcessed": 524288,
+      "rmsLevel": {
+        "value": -46.46985342048299,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.12691224726793,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.111904867378875,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.11929700214569,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.59430407086475,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.555363853166604,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 12.109096249914728,
+      "nanotime": 701034133527500,
+      "totalSamplesProcessed": 557056,
+      "rmsLevel": {
+        "value": -46.215642940913504,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.11847723305519,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.084004147913234,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.106311582860855,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.26007949113885,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -42.113901516415325,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 13.118250707979314,
+      "nanotime": 701035498400125,
+      "totalSamplesProcessed": 622592,
+      "rmsLevel": {
+        "value": -46.31132322894052,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.58329461071263,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.549481011222824,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.55993020579124,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.33987420666384,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -27.095244407142303,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 14.128547374974005,
+      "nanotime": 701036180208458,
+      "totalSamplesProcessed": 655360,
+      "rmsLevel": {
+        "value": -38.10844012327707,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -46.24689233760087,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -38.39811089608777,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -38.25040761667026,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -103.3757592121232,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -27.095244407142303,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 15.13824374997057,
+      "nanotime": 701037548466875,
+      "totalSamplesProcessed": 720896,
+      "rmsLevel": {
+        "value": -48.80440204929873,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -50.20350453028087,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -50.092712519758614,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -50.13239633482546,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -105.7336332645529,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -41.736433494909456,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 16.1471555409953,
+      "nanotime": 701038226666500,
+      "totalSamplesProcessed": 753664,
+      "rmsLevel": {
+        "value": -49.07874003647582,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -50.91053788620955,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -50.81689314821192,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -50.85713803779362,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.87998631486651,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -43.6498202479866,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 17.158605415956117,
+      "nanotime": 701039592022291,
+      "totalSamplesProcessed": 819200,
+      "rmsLevel": {
+        "value": -44.330712717574116,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -48.54057917698271,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -45.23994625924418,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -45.174234250481604,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.74341939238113,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -33.59612842379528,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 18.16980974993203,
+      "nanotime": 701040276131416,
+      "totalSamplesProcessed": 851968,
+      "rmsLevel": {
+        "value": -47.0048902851365,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -48.038876379267194,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.99212465534472,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -48.02063192349743,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -104.37540788177482,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -35.02179775434453,
+        "unit": "dBFS"
+      }
+    },
+    {
+      "elapsed_seconds": 19.181874249945395,
+      "nanotime": 701041641117458,
+      "totalSamplesProcessed": 917504,
+      "rmsLevel": {
+        "value": -47.015474824408706,
+        "unit": "dBFS"
+      },
+      "rmsLevelAWeighted": {
+        "value": -47.45868021884486,
+        "unit": "dBFS"
+      },
+      "rmsLevelCWeighted": {
+        "value": -47.436502226313564,
+        "unit": "dBFS"
+      },
+      "rmsLevelInBand": {
+        "value": -47.44546390730005,
+        "unit": "dBFS"
+      },
+      "rmsLevelOutOfBand": {
+        "value": -105.21251883794625,
+        "unit": "dBFS"
+      },
+      "peakLevel": {
+        "value": -43.23734534055455,
+        "unit": "dBFS"
+      }
+    }
+  ],
+  "complete": true,
+  "play_requested": true,
+  "play_response": {
+    "message": "Starting generator"
+  },
+  "tone_on_time": "2026-12-07T17:18:47-08:00",
+  "peak_near_1khz_hz": 999.755859375,
+  "peak_near_1khz_dbfs": -47.96055603027344,
+  "stable_a_weighted_dbfs": -47.55728734092443,
+  "stable_a_weighted_range_db": 4.6636455486086845,
+  "generator_stop_confirmed": true,
+  "finished": "2026-12-07T17:19:09-08:00"
+}

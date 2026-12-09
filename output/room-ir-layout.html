@@ -1,0 +1,389 @@
+<div id="room-ir-layout-v1">
+  <style>
+    #room-ir-layout-v1 { display:grid; gap:calc(var(--font-size-base) * 1); color:var(--foreground); }
+    #room-ir-layout-v1 .topline, #room-ir-layout-v1 .selection, #room-ir-layout-v1 .actions { display:flex; flex-wrap:wrap; align-items:center; gap:calc(var(--font-size-base) * .65); }
+    #room-ir-layout-v1 .topline { justify-content:space-between; padding-inline-end:90px; }
+    #room-ir-layout-v1 .field-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:calc(var(--font-size-base) * .75); }
+    #room-ir-layout-v1 .field-grid label { min-width:0; }
+    #room-ir-layout-v1 .diagram { width:100%; display:block; overflow:visible; touch-action:none; user-select:none; }
+    #room-ir-layout-v1 .diagram text { fill:var(--foreground); font-weight:400; }
+    #room-ir-layout-v1 .diagram .muted-label { fill:var(--muted-foreground); }
+    #room-ir-layout-v1 .diagram .gridline { stroke:var(--border); stroke-width:1; opacity:.55; pointer-events:none; }
+    #room-ir-layout-v1 .diagram .room-wall { fill:none; stroke:var(--muted-foreground); stroke-width:1.5; }
+    #room-ir-layout-v1 .diagram .range-line { stroke:var(--muted-foreground); stroke-width:1.5; pointer-events:none; }
+    #room-ir-layout-v1 .diagram .axis-line { stroke:var(--viz-series-1); stroke-width:1.5; stroke-dasharray:5 5; pointer-events:none; }
+    #room-ir-layout-v1 .diagram .source-mark { stroke:var(--viz-series-1); fill:var(--viz-series-1); fill-opacity:.15; stroke-width:1.5; }
+    #room-ir-layout-v1 .diagram .mic-mark { stroke:var(--viz-series-2); fill:var(--viz-series-2); fill-opacity:.15; stroke-width:1.5; }
+    #room-ir-layout-v1 .diagram .source-axis { stroke:var(--viz-series-1); stroke-width:2; fill:none; pointer-events:none; }
+    #room-ir-layout-v1 .diagram .mic-axis { stroke:var(--viz-series-2); stroke-width:2; fill:none; pointer-events:none; }
+    #room-ir-layout-v1 .diagram .selected-ring { stroke:var(--foreground); stroke-width:1; fill:none; opacity:.65; pointer-events:none; }
+    #room-ir-layout-v1 .diagram .hit-area { fill:transparent; stroke:none; cursor:grab; }
+    #room-ir-layout-v1 .diagram .rotation-dot { fill:var(--foreground); stroke:none; }
+    #room-ir-layout-v1 .diagram .rotation-stem { stroke:var(--muted-foreground); stroke-width:1; pointer-events:none; }
+    #room-ir-layout-v1 .point-row { display:grid; grid-template-columns:minmax(80px,1fr) minmax(130px,2fr); align-items:end; gap:calc(var(--font-size-base) * .75); }
+    #room-ir-layout-v1 .spacer { flex:1 1 auto; }
+    #room-ir-layout-v1 .geometry-line { display:flex; flex-wrap:wrap; gap:calc(var(--font-size-base) * .8); }
+    @media(max-width:480px) {
+      #room-ir-layout-v1 .field-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      #room-ir-layout-v1 .topline { justify-content:flex-start; }
+    }
+  </style>
+
+  <div class="topline">
+    <h3>房间 IR · 测点布置</h3>
+    <label class="form-label">单位
+      <select class="form-select" data-field="unit" aria-label="长度单位"><option value="inch">inch</option><option value="cm">cm</option></select>
+    </label>
+  </div>
+  <div class="viz-row text-small">
+    <span data-display="room"></span>
+    <span class="viz-badge" data-display="status">示例起点，尚未现场核对</span>
+  </div>
+
+  <svg class="diagram" role="img" aria-label="可拖动音箱与话筒的房间俯视图；也可通过下方数字输入设置位置和角度"></svg>
+
+  <div class="geometry-line tabular-nums" aria-live="polite" data-display="geometry"></div>
+  <div class="text-small text-muted" data-display="angle"></div>
+
+  <div class="selection">
+    <button class="btn" type="button" data-select="source" aria-pressed="true">S1 · LYD 7</button>
+    <button class="btn" type="button" data-select="microphone" aria-pressed="false">MIC · C414 XLS</button>
+    <span class="spacer"></span>
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-field="lock"><span class="form-check-label">固定音箱</span></label>
+  </div>
+
+  <div class="field-grid">
+    <label class="form-label">距左墙 x <span data-display="unit-label"></span><input class="form-control" data-coordinate="x" type="number" min="0" step="0.1" inputmode="decimal"></label>
+    <label class="form-label">距前墙 y <span data-display="unit-label"></span><input class="form-control" data-coordinate="y" type="number" min="0" step="0.1" inputmode="decimal"></label>
+    <label class="form-label">离地高度 z <span data-display="unit-label"></span><input class="form-control" data-coordinate="z" type="number" min="0" step="0.1" placeholder="待量" inputmode="decimal"></label>
+    <label class="form-label">朝向 °<input class="form-control" data-coordinate="yaw" type="number" min="0" max="359.9" step="0.1" inputmode="decimal"></label>
+    <label class="form-label">俯仰 °<input class="form-control" data-coordinate="pitch" type="number" min="-90" max="90" step="0.1" inputmode="decimal"></label>
+  </div>
+  <div class="text-small text-muted">0° 朝前墙，90° 朝右墙；俯仰正值向上。S1 标点为音箱声轴参考点，MIC 为胶囊中心。</div>
+  <div class="actions">
+    <button class="btn" type="button" data-action="aim">音箱对准话筒</button>
+    <button class="btn btn-ghost" type="button" data-action="baseline">1 m 基准方案</button>
+    <span class="text-small text-muted" data-display="aim-status"></span>
+  </div>
+
+  <hr>
+  <div class="point-row">
+    <label class="form-label">测点名称<input class="form-control" type="text" value="P1" maxlength="30" data-field="name" aria-label="测点名称"></label>
+    <label class="form-label">保存的点位<select class="form-select" data-field="saved" aria-label="选择保存的测点"><option value="">尚未保存</option></select></label>
+  </div>
+  <label class="form-check"><input class="form-check-input" type="checkbox" data-field="verified"><span class="form-check-label">位置、高度和角度已在现场核对</span></label>
+  <div class="actions">
+    <button class="btn" type="button" data-action="save">保存测点</button>
+    <button class="btn btn-ghost" type="button" data-action="new">新测点</button>
+    <span class="spacer"></span>
+    <button class="btn btn-primary" type="button" data-action="send">把这个测点发给你</button>
+  </div>
+  <div class="text-small" role="status" aria-live="polite" data-display="message"></div>
+  <div data-display="fallback" hidden><label class="form-label">布局记录<textarea class="form-control" rows="7" readonly aria-label="可复制回对话的布局记录"></textarea></label></div>
+  <div class="text-small text-muted">RIR：尚未测量 · 布置方案需现场对应后采集</div>
+</div>
+
+<script>
+(() => {
+  const root = document.getElementById('room-ir-layout-v1');
+  const svg = root.querySelector('.diagram');
+  const NS = 'http://www.w3.org/2000/svg';
+  const room = {width:200,length:240,height:100};
+  const clone = value => JSON.parse(JSON.stringify(value));
+  const normal = value => ((value % 360) + 360) % 360;
+  const clamp = (value, low, high) => Math.min(high, Math.max(low, value));
+  const radians = degrees => degrees * Math.PI / 180;
+  const degree = radians => radians * 180 / Math.PI;
+  const defaults = () => ({name:'P1',field_verified:false,
+    source:{x:65,y:65,z:null,yaw:180,pitch:0},
+    microphone:{x:65,y:65 + 100 / 2.54,z:null,yaw:0,pitch:0}});
+  let layout = defaults();
+  let selected = 'source';
+  let unit = 'inch';
+  let locked = false;
+  let points = [];
+  let revision = 0;
+  let drag = null;
+  let screen = {x:0,y:0,scale:1};
+  let svgWidth = 0;
+
+  const q = (kind, key) => root.querySelector(`[data-${kind}="${key}"]`);
+  const display = (key, value) => { q('display', key).textContent = value; };
+  const fmt = value => Number(value).toFixed(1).replace(/\.0$/, '');
+  const scaled = value => value * (unit === 'cm' ? 2.54 : 1);
+  const fromUnit = value => value / (unit === 'cm' ? 2.54 : 1);
+  const length = value => `${fmt(scaled(value))} ${unit}`;
+
+  function sanitise(data) {
+    if (!data || data.schema !== 'room-ir-layout/v1' || !data.source || !data.microphone) return null;
+    const result = {name:String(data.point_id || 'P1').slice(0,30), field_verified:data.position_verified === true};
+    for (const key of ['source','microphone']) {
+      const item = data[key];
+      if (![item.x,item.y,item.yaw,item.pitch].every(Number.isFinite)) return null;
+      result[key] = {x:clamp(item.x,0,room.width), y:clamp(item.y,0,room.length),
+        z:item.z === null || !Number.isFinite(item.z) ? null : clamp(item.z,0,room.height),
+        yaw:normal(item.yaw), pitch:clamp(item.pitch,-90,90)};
+    }
+    if (result.source.z === null || result.microphone.z === null) result.field_verified = false;
+    return result;
+  }
+
+  function pack(item = layout) {
+    return {schema:'room-ir-layout/v1',revision,point_id:item.name,
+      room_inches:room, coordinate_origin:'front-left-floor',
+      coordinates_unit:'inch', yaw_convention:'0=front (-y), 90=right (+x); clockwise',
+      pitch_convention:'positive=up', position_verified:item.field_verified,
+      source:{id:'S1',model:'Dynaudio LYD 7',usb_output:1,reference:'manufacturer acoustic axis',...clone(item.source)},
+      microphone:{id:'MIC',model:'AKG C414 XLS',usb_input:9,reference:'capsule centre',...clone(item.microphone)},
+      rir_measured:false};
+  }
+
+  function restore(state, initial = false) {
+    const incomingRevision=Number(state?.modelContent?.revision)||0;
+    if(!initial&&incomingRevision<=revision)return;
+    const current = sanitise(state?.modelContent);
+    if (!current) return;
+    revision=incomingRevision;
+    layout = current;
+    const detail = state.privateContent || {};
+    unit = detail.unit === 'cm' ? 'cm' : 'inch';
+    selected = detail.selected === 'microphone' ? 'microphone' : 'source';
+    locked = detail.locked === true;
+    points = Array.isArray(detail.points) ? detail.points.map(sanitise).filter(Boolean) : [];
+  }
+
+  function persist() {
+    revision=Math.max(Date.now(),revision+1);
+    if (typeof window.openai?.setWidgetState !== 'function') return;
+    const state = {modelContent:pack(),privateContent:{unit,selected,locked,points:points.slice(-24).map(pack)}};
+    window.openai.setWidgetState(state).catch(() => {});
+  }
+
+  function invalidate() { layout.field_verified = false; }
+  function message(text) { display('message', text); }
+  function geometry() {
+    const a = layout.source, b = layout.microphone;
+    const dx=b.x-a.x, dy=b.y-a.y;
+    const planar=Math.hypot(dx,dy);
+    const bearing=planar > 1e-8 ? normal(degree(Math.atan2(dx,-dy))) : null;
+    const horizontalOffAxis=bearing === null ? null : Math.abs(((bearing-a.yaw+540)%360)-180);
+    const dz=a.z !== null && b.z !== null ? b.z-a.z : null;
+    const distance=dz === null ? null : Math.hypot(planar,dz);
+    const targetPitch=dz === null || planar < 1e-8 ? null : degree(Math.atan2(dz,planar));
+    let offAxis3d=null;
+    if (distance !== null && distance > 1e-8) {
+      const y=radians(a.yaw), p=radians(a.pitch);
+      const dot=(Math.sin(y)*Math.cos(p)*dx - Math.cos(y)*Math.cos(p)*dy + Math.sin(p)*dz) / distance;
+      offAxis3d=degree(Math.acos(clamp(dot,-1,1)));
+    }
+    return {planar,bearing,horizontalOffAxis,distance,targetPitch,offAxis3d};
+  }
+
+  function element(tag, attributes = {}, text = null) {
+    const item=document.createElementNS(NS,tag);
+    for (const [key,value] of Object.entries(attributes)) item.setAttribute(key,String(value));
+    if (text !== null) item.textContent=text;
+    return item;
+  }
+
+  function draw() {
+    const width=Math.max(280,Math.round(root.getBoundingClientRect().width));
+    svgWidth=width;
+    const plotWidth=Math.min(width-128,350), plotHeight=plotWidth*room.length/room.width;
+    const x=(width-plotWidth)/2, y=72, height=plotHeight+156;
+    screen={x,y,scale:plotWidth/room.width};
+    svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+    svg.style.height=`${height}px`;
+    svg.replaceChildren();
+    svg.append(element('title',{},'200 × 240 inch 房间；拖动 S1 或 MIC 改变点位，拖动小圆点改变朝向'));
+    svg.append(element('desc',{},'左前地面为原点。所有标点是参考点，不表示音箱外壳尺寸。高度在数字输入中记录。'));
+    const toScreen = item => ({x:x+item.x*screen.scale,y:y+item.y*screen.scale});
+    for (let i=20;i<room.width;i+=20) svg.append(element('line',{x1:x+i*screen.scale,y1:y,x2:x+i*screen.scale,y2:y+plotHeight,class:'gridline'}));
+    for (let i=20;i<room.length;i+=20) svg.append(element('line',{x1:x,y1:y+i*screen.scale,x2:x+plotWidth,y2:y+i*screen.scale,class:'gridline'}));
+    svg.append(element('rect',{x,y,width:plotWidth,height:plotHeight,class:'room-wall'}));
+    svg.append(element('text',{x:width/2,y:22,'text-anchor':'middle'},'前墙 · y = 0'));
+    svg.append(element('text',{x:width/2,y:y+plotHeight+45,'text-anchor':'middle'},`后墙 · ${length(room.width)} 宽`));
+    const sideX=Math.max(14,x-39), sideY=y+plotHeight/2;
+    svg.append(element('text',{x:sideX,y:sideY,transform:`rotate(-90 ${sideX} ${sideY})`,'text-anchor':'middle',class:'muted-label'},`左墙 · ${length(room.length)} 长`));
+    const ticks=width<430?[0,100,200]:[0,50,100,150,200];
+    for (const v of ticks) {
+      const tx=x+v*screen.scale;
+      svg.append(element('line',{x1:tx,y1:y+plotHeight,x2:tx,y2:y+plotHeight+5,class:'gridline'}));
+      svg.append(element('text',{x:tx,y:y+plotHeight+22,'text-anchor':'middle',class:'muted-label text-small'},fmt(scaled(v))));
+    }
+    const a=toScreen(layout.source),b=toScreen(layout.microphone);
+    svg.append(element('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:'range-line'}));
+    const axisLength=58;
+    svg.append(element('line',{x1:a.x,y1:a.y,x2:a.x+Math.sin(radians(layout.source.yaw))*axisLength,y2:a.y-Math.cos(radians(layout.source.yaw))*axisLength,class:'axis-line'}));
+    const drawOrder=selected==='source'?['microphone','source']:['source','microphone'];
+    for (const key of drawOrder) {
+      const item=layout[key], point=toScreen(item), group=element('g',{'data-mark':key});
+      const yaw=radians(item.yaw), dx=Math.sin(yaw),dy=-Math.cos(yaw);
+      const name=key==='source'?'S1':layout.name;
+      if (key===selected) group.append(element('circle',{cx:point.x,cy:point.y,r:24,class:'selected-ring'}));
+      if (key==='source') group.append(element('rect',{x:point.x-11,y:point.y-11,width:22,height:22,rx:2,transform:`rotate(${item.yaw} ${point.x} ${point.y})`,class:'source-mark'}));
+      else group.append(element('circle',{cx:point.x,cy:point.y,r:11,class:'mic-mark'}));
+      group.append(element('line',{x1:point.x,y1:point.y,x2:point.x+dx*24,y2:point.y+dy*24,class:key==='source'?'source-axis':'mic-axis'}));
+      const labelX=clamp(point.x+30,x+22,x+plotWidth-24);
+      let labelY=point.y-18;
+      if (labelY<y+16) labelY=point.y+31;
+      group.append(element('text',{x:labelX,y:labelY,'text-anchor':'middle','pointer-events':'none'},name));
+      const hit=element('circle',{cx:point.x,cy:point.y,r:22,class:'hit-area','data-drag':key,
+        'data-tooltip':`${key==='source'?'LYD 7':'C414'} · x ${length(item.x)}，y ${length(item.y)}`});
+      group.append(hit);
+      if (key===selected && !(key==='source' && locked)) {
+        const hx=point.x+dx*43,hy=point.y+dy*43;
+        group.append(element('line',{x1:point.x+dx*25,y1:point.y+dy*25,x2:hx,y2:hy,class:'rotation-stem'}));
+        group.append(element('circle',{cx:hx,cy:hy,r:5,class:'rotation-dot'}));
+        group.append(element('circle',{cx:hx,cy:hy,r:18,class:'hit-area','data-rotate':key,'data-tooltip':'拖动旋转朝向'}));
+      }
+      svg.append(group);
+    }
+  }
+
+  function syncInputs() {
+    q('field','unit').value=unit;
+    q('field','name').value=layout.name;
+    q('field','lock').checked=locked;
+    q('field','verified').checked=layout.field_verified;
+    root.querySelectorAll('[data-display="unit-label"]').forEach(node => { node.textContent=`(${unit})`; });
+    for (const button of root.querySelectorAll('[data-select]')) button.setAttribute('aria-pressed',String(button.dataset.select===selected));
+    const current=layout[selected];
+    for (const field of root.querySelectorAll('[data-coordinate]')) {
+      const key=field.dataset.coordinate;
+      field.value=current[key]===null?'':fmt(['x','y','z'].includes(key)?scaled(current[key]):current[key]);
+      field.disabled=selected==='source'&&locked;
+      field.max=key==='x'?scaled(room.width):key==='y'?scaled(room.length):key==='z'?scaled(room.height):key==='yaw'?359.9:90;
+    }
+    q('action','aim').disabled=locked;
+    const save=q('field','saved');
+    save.replaceChildren(new Option(points.length?'选择已保存点位':'尚未保存',''));
+    for (let i=0;i<points.length;i++) save.add(new Option(`${points[i].name} · ${points[i].field_verified?'现场位置':'方案'} · RIR 未测`,String(i)));
+    const match=points.findIndex(point=>point.name===layout.name);
+    if (match>=0) save.value=String(match);
+  }
+
+  function update(sync = true) {
+    if (sync) syncInputs();
+    display('room',`${length(room.width)} × ${length(room.length)} · 高 ${length(room.height)}`);
+    display('status',layout.field_verified?'已核对的现场布局':'摆位方案，尚未现场核对');
+    const g=geometry();
+    const values=[`平面麦距 ${length(g.planar)}`,g.distance===null?'立体麦距：待填高度':`立体麦距 ${length(g.distance)}`,
+      g.horizontalOffAxis===null?'水平方向：两点重合':`水平偏轴 ${fmt(g.horizontalOffAxis)}°`];
+    const target=q('display','geometry');
+    target.replaceChildren(...values.map(value=>{const span=document.createElement('span');span.textContent=value;return span;}));
+    display('angle',g.targetPitch===null?'目标俯仰角：待填两者高度':`音箱对准话筒所需俯仰 ${g.targetPitch>=0?'+':''}${fmt(g.targetPitch)}° · 立体偏轴 ${fmt(g.offAxis3d)}°`);
+    display('aim-status',locked?'音箱固定，拖动话筒比较点位':'小圆点调朝向；数字输入可精确定位');
+    draw();
+  }
+
+  function savePoint() {
+    if (!/^[A-Za-z0-9_-]{1,30}$/.test(layout.name)) {
+      message('测点名称请用 P1、P2 等字母和数字，或短横线、下划线。');
+      return false;
+    }
+    const index=points.findIndex(point=>point.name===layout.name);
+    if (index<0) points.push(clone(layout)); else points[index]=clone(layout);
+    update(); persist();
+    message(`已保存 ${layout.name} 的${layout.field_verified?'现场位置':'摆位方案'}；RIR 尚未采集。`);
+    return true;
+  }
+
+  root.querySelectorAll('[data-select]').forEach(button=>button.addEventListener('click',()=>{selected=button.dataset.select;update();persist();}));
+  q('field','unit').addEventListener('change',event=>{unit=event.target.value;update();persist();});
+  q('field','lock').addEventListener('change',event=>{locked=event.target.checked;update();persist();});
+  q('field','name').addEventListener('change',event=>{layout.name=event.target.value.trim()||'P1';update();persist();});
+  q('field','verified').addEventListener('change',event=>{
+    if (event.target.checked&&(layout.source.z===null||layout.microphone.z===null)) {
+      event.target.checked=false;message('请先填写音箱声轴和话筒胶囊的离地高度。');return;
+    }
+    layout.field_verified=event.target.checked;update();persist();
+  });
+  root.querySelectorAll('[data-coordinate]').forEach(field=>field.addEventListener('change',()=>{
+    if (selected==='source'&&locked) return;
+    const key=field.dataset.coordinate;
+    if (key==='z'&&field.value==='') layout[selected].z=null;
+    else {
+      let value=Number(field.value);
+      if (!Number.isFinite(value)||field.value==='') {update();return;}
+      if (['x','y','z'].includes(key)) value=fromUnit(value);
+      layout[selected][key]=key==='yaw'?normal(value):clamp(value,key==='pitch'?-90:0,key==='x'?room.width:key==='y'?room.length:key==='z'?room.height:90);
+    }
+    invalidate();update();persist();
+  }));
+  q('field','saved').addEventListener('change',event=>{
+    if (event.target.value==='') return;
+    const saved=points[Number(event.target.value)];if(saved){layout=clone(saved);update();persist();message(`已载入 ${layout.name}。`);}
+  });
+  q('action','save').addEventListener('click',savePoint);
+  q('action','new').addEventListener('click',()=>{
+    let n=(Number(layout.name.match(/^P(\d+)$/)?.[1])||0)+1;while(points.some(point=>point.name===`P${n}`))n++;
+    layout={...clone(layout),name:`P${n}`,field_verified:false};selected='microphone';update();persist();message('新测点沿用当前摆位，可移动话筒后保存。');
+  });
+  q('action','aim').addEventListener('click',()=>{
+    if(locked)return;
+    const g=geometry();if(g.bearing===null){message('请先把音箱和话筒分开。');return;}
+    layout.source.yaw=g.bearing;
+    if(g.targetPitch!==null)layout.source.pitch=g.targetPitch;
+    invalidate();update();persist();message('图中音箱已朝向话筒；现场仍需按图调整。');
+  });
+  q('action','baseline').addEventListener('click',()=>{
+    const a=layout.source;
+    if(locked&&Math.abs(a.pitch)>.1){message('固定的音箱有俯仰角；若要建立同高度基准，请先取消固定并将音箱放平。');return;}
+    const distance=100/2.54;
+    const x=a.x+Math.sin(radians(a.yaw))*distance,y=a.y-Math.cos(radians(a.yaw))*distance;
+    if(x<0||x>room.width||y<0||y>room.length){message('这个朝向的 1 m 点落在房间外；先调整音箱位置或朝向。');return;}
+    layout.microphone={x,y,z:a.z,yaw:normal(a.yaw+180),pitch:0};
+    if(!locked)layout.source.pitch=0;invalidate();selected='microphone';update();persist();message('已建立同高度、正前方约 1 m 的基准方案；不是最优位置结论。');
+  });
+
+  function pointer(event) {
+    const rect=svg.getBoundingClientRect();
+    return {x:(event.clientX-rect.left)*svgWidth/rect.width,y:(event.clientY-rect.top)*svgWidth/rect.width};
+  }
+  svg.addEventListener('pointerdown',event=>{
+    const mark=event.target.closest('[data-drag],[data-rotate]');if(!mark)return;
+    const key=mark.dataset.drag||mark.dataset.rotate;
+    selected=key;
+    if(key==='source'&&locked){update();message('音箱已固定；可取消“固定音箱”后调整。');return;}
+    const position=pointer(event),item=layout[key];
+    drag={key,kind:mark.hasAttribute('data-rotate')?'rotate':'move',id:event.pointerId,
+      dx:position.x-(screen.x+item.x*screen.scale),dy:position.y-(screen.y+item.y*screen.scale)};
+    svg.setPointerCapture(event.pointerId);event.preventDefault();update();
+  });
+  svg.addEventListener('pointermove',event=>{
+    if(!drag||drag.id!==event.pointerId)return;
+    const pos=pointer(event),item=layout[drag.key];
+    if(drag.kind==='move'){
+      item.x=clamp((pos.x-drag.dx-screen.x)/screen.scale,0,room.width);
+      item.y=clamp((pos.y-drag.dy-screen.y)/screen.scale,0,room.length);
+    }else{
+      item.yaw=normal(degree(Math.atan2(pos.x-(screen.x+item.x*screen.scale),-(pos.y-(screen.y+item.y*screen.scale)))));
+    }
+    invalidate();update();
+  });
+  function stopDrag(event){if(drag&&drag.id===event.pointerId){drag=null;persist();}}
+  svg.addEventListener('pointerup',stopDrag);svg.addEventListener('pointercancel',stopDrag);
+
+  q('action','send').addEventListener('click',async()=>{
+    if(!savePoint())return;
+    const data=pack();
+    const prompt=`请记录并检查这个房间 IR 测点。${layout.field_verified?'我已经在现场核对位置、高度和角度，请接着做低音量 RIR 测量。':'这是摆位方案，尚未现场核对；请先给对应的摆位步骤，等现场就位后再测。'}\n`+
+      '只有 1 号 LYD 7 用于本次测试；C414 XLS 接 DM3 USB 9，播放为 USB 1。\n'+JSON.stringify(data,null,2)+
+      '\n这些坐标用于后续 RIR；不要追填为前四轮噪声测量的已知坐标。';
+    if(typeof window.openai?.sendFollowUpMessage==='function'){
+      try{await window.openai.sendFollowUpMessage({prompt,title:`记录 ${layout.name} 并继续房间 IR`});message('已提交当前测点。');}
+      catch{q('display','fallback').hidden=false;root.querySelector('textarea').value=prompt;message('可复制下方记录回对话。');}
+    }else{
+      q('display','fallback').hidden=false;root.querySelector('textarea').value=prompt;message('复制下方记录回对话即可继续。');
+    }
+  });
+
+  restore(window.openai?.widgetState,true);
+  window.addEventListener('openai:set_globals',event=>{
+    if(event.detail?.globals?.widgetState){restore(event.detail.globals.widgetState);update();}
+  });
+  new ResizeObserver(()=>draw()).observe(root);
+  update();
+})();
+</script>

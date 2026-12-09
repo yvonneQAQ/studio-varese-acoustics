@@ -1,0 +1,21 @@
+{
+  "report_date": "2026-12-07",
+  "report_pages": 17,
+  "initial_six_receiver_coverage_complete": true,
+  "sources": 2,
+  "receiver_positions": 6,
+  "pair_count": 12,
+  "saved_measurements": 34,
+  "primary_measurements": 24,
+  "additional_measurements_retained": 10,
+  "paired_T20_cells_accepted": 28,
+  "paired_T20_cells_total": 48,
+  "review_pending": [
+    "S1-P5; recheck deferred by user"
+  ],
+  "hardware_EQ_applied": false,
+  "EQ_after_remeasure_completed": false,
+  "pdf_path": "output/pdf/studio_rir_six_positions_2026-12-07.pdf",
+  "packet_path": "output/studio_rir_six_positions_2026-12-07",
+  "verification": "34 unique UUIDs match final REW inventory; all CSV/WAV exports agree with NPZ; all final PDF pages rendered and visually reviewed."
+}

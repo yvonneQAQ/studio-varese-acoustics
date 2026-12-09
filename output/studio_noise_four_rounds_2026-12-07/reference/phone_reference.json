@@ -1,0 +1,9 @@
+{
+  "phone": "iPhone 17 Pro",
+  "app": "NIOSH SLM",
+  "reading_dBA": 64.2,
+  "statistic": "user-reported stable instantaneous A-weighted SPL while 1 kHz tone was playing",
+  "tone_session": "runs/phone_calibration_setup_20261207/tone04_minus60",
+  "source": "user",
+  "absolute_accuracy_verified": false
+}

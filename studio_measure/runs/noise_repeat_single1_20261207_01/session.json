@@ -1,0 +1,390 @@
+{
+  "format_version": 1,
+  "created": "2026-12-07T17:32:13-08:00",
+  "demo": false,
+  "config": {
+    "room": "Studio — replace with room name",
+    "api_url": "http://127.0.0.1:4735",
+    "timezone": "America/Los_Angeles",
+    "hardware": {
+      "microphone": "AKG C414 XLS",
+      "pattern": "omnidirectional",
+      "interface": "Yamaha DM3",
+      "device_name_contains": "DM3",
+      "gain_note": "上次用户报告话放增益 0 dB；本轮未从 DM3 读取实际增益，复测需现场核对并固定。",
+      "routing_verified": false,
+      "input_usb_channel": 9
+    },
+    "calibration": {
+      "spl_verified": false,
+      "spl_reference": "",
+      "mic_response_verified": false,
+      "noise_floor_verified": false,
+      "notes": "未校准时仅报告 dBFS 相对噪声，不判 NC 达标",
+      "phone_reference_estimate": {
+        "status": "provisional",
+        "applied_to_rew": true,
+        "valid_usb_input": 9,
+        "sample_rate_hz": 48000,
+        "offset_db": 111.32907246703508,
+        "reference_dba": 64.2,
+        "record": "studio_measure/runs/phone_nc_estimate_20261207_01/phone_reference.json",
+        "note": "仅在话筒、指向和增益不变时有效；不等于已核实绝对声压或 NC 达标。"
+      }
+    },
+    "points": [
+      "P1"
+    ],
+    "speakers": [
+      {
+        "name": "L",
+        "output_channel": "L"
+      },
+      {
+        "name": "R",
+        "output_channel": "R"
+      }
+    ],
+    "noise_seconds": 60,
+    "noise_position": "P1",
+    "repeats": 2,
+    "sweep": {
+      "start_hz": 60,
+      "end_hz": 16000,
+      "level_dbfs": -30,
+      "timeout_seconds": 120
+    },
+    "eq": {
+      "min_hz": 60,
+      "max_hz": 300,
+      "max_filters": 3,
+      "max_cut_db": 6,
+      "min_peak_db": 3,
+      "min_q": 0.7,
+      "max_q": 6,
+      "target_tilt_db_per_octave": 0,
+      "tolerance_db": 4,
+      "reference_band_hz": [
+        300,
+        1000
+      ]
+    },
+    "notes": "声学条件：填写门、空调、家具、温湿度；测点请用胶带定位。EQ 仅用于监听输出。",
+    "room_dimensions": {
+      "width_m": 5.08,
+      "length_m": 6.096,
+      "height_m": 2.54,
+      "width_inches": 200,
+      "length_inches": 240,
+      "height_inches": 100,
+      "volume_m3": 78.65790720000001,
+      "source": "用户现场提供：200 × 240 inch，高 100 inch；按宽、长、高记录"
+    }
+  },
+  "upstream": {
+    "repository": "https://github.com/audiomacgyver/rew-iqc",
+    "commit": "5a1e3721c47efd296822368b5062b8187d700c36",
+    "version": "1.4.1",
+    "files": [
+      "rew_iqc.py",
+      "LICENSE"
+    ],
+    "modified": false,
+    "used": [
+      "REWClient",
+      "LimitMask.check_magnitude"
+    ]
+  },
+  "stages": {
+    "before": {
+      "started": "2026-12-07T17:32:13-08:00",
+      "complete": true,
+      "snapshot": {
+        "/audio/status": {
+          "enabled": true,
+          "ready": true
+        },
+        "/audio/driver": {
+          "driver": "Java"
+        },
+        "/audio/samplerate": {
+          "value": 48000.0,
+          "unit": "Hz"
+        },
+        "/audio/input-cal": {
+          "currentInputSelection": "Yamaha DM3 No name 1",
+          "separateCalFileForEachInput": false,
+          "inputDeviceIsCWeighted": false,
+          "calDataAllInputs": {
+            "calFilePath": "",
+            "dBFSAt94dBSPL": -17.329072467035076,
+            "fullScaleSineVrms": 1.0
+          }
+        },
+        "/audio/java/input-device": {
+          "device": "Yamaha DM3"
+        },
+        "/audio/java/output-device": {
+          "device": "Yamaha DM3"
+        },
+        "/audio/java/input-channel": {
+          "channel": 9
+        },
+        "/audio/java/output-channel": {
+          "channel": "L"
+        },
+        "/audio/java/output-channel-mapping": {
+          "mapping": [
+            {
+              "index": 1,
+              "hardwareChannel": 1,
+              "channelLabel": "L"
+            },
+            {
+              "index": 2,
+              "hardwareChannel": 2,
+              "channelLabel": "R"
+            },
+            {
+              "index": 3,
+              "hardwareChannel": 3,
+              "channelLabel": "C"
+            },
+            {
+              "index": 4,
+              "hardwareChannel": 4,
+              "channelLabel": "LFE"
+            },
+            {
+              "index": 5,
+              "hardwareChannel": 5,
+              "channelLabel": "BL"
+            },
+            {
+              "index": 6,
+              "hardwareChannel": 6,
+              "channelLabel": "BR"
+            },
+            {
+              "index": 7,
+              "hardwareChannel": 7,
+              "channelLabel": "SL"
+            },
+            {
+              "index": 8,
+              "hardwareChannel": 8,
+              "channelLabel": "SR"
+            },
+            {
+              "index": 9,
+              "hardwareChannel": 9,
+              "channelLabel": "Lss"
+            },
+            {
+              "index": 10,
+              "hardwareChannel": 10,
+              "channelLabel": "Rss"
+            },
+            {
+              "index": 11,
+              "hardwareChannel": 11,
+              "channelLabel": "Ltf"
+            },
+            {
+              "index": 12,
+              "hardwareChannel": 12,
+              "channelLabel": "Rtf"
+            },
+            {
+              "index": 13,
+              "hardwareChannel": 13,
+              "channelLabel": "Lts"
+            },
+            {
+              "index": 14,
+              "hardwareChannel": 14,
+              "channelLabel": "Rts"
+            },
+            {
+              "index": 15,
+              "hardwareChannel": 15,
+              "channelLabel": "Ltr"
+            },
+            {
+              "index": 16,
+              "hardwareChannel": 16,
+              "channelLabel": "Rtr"
+            },
+            {
+              "index": 17,
+              "hardwareChannel": 17,
+              "channelLabel": "Ref"
+            },
+            {
+              "index": 18,
+              "hardwareChannel": 18,
+              "channelLabel": "Ext1"
+            }
+          ]
+        },
+        "/measure/level": {
+          "value": -30.0,
+          "unit": "dBFS"
+        },
+        "/measure/sweep/configuration": {
+          "startFrequency": 20,
+          "endFrequency": 20000,
+          "length": "256k",
+          "fillSilenceWithDither": false
+        },
+        "/rta/configuration": {
+          "mode": "Spectrum",
+          "smoothing": "None",
+          "fftLength": "64k",
+          "window": "Hann",
+          "averaging": "None",
+          "stopAt": false,
+          "stopAtValue": 100,
+          "maximumOverlap": "50%",
+          "calcDistortionEnabled": false,
+          "restartCaptureOnGeneratorChange": false,
+          "stopGeneratorWithRTA": false,
+          "use64BitFFT": true,
+          "adjustRTALevels": false,
+          "fundamentalFromSineGen": true
+        }
+      },
+      "measurements": [],
+      "noise": {
+        "frequency_hz": [
+          3.981071710586548,
+          7.962143421173096,
+          15.924286842346191,
+          31.848573684692383,
+          63.697147369384766,
+          127.39429473876953,
+          254.78858947753906,
+          509.5771789550781,
+          1019.1543579101562,
+          2038.3087158203125,
+          4076.617431640625,
+          8153.23486328125,
+          16306.4697265625
+        ],
+        "dbfs": [
+          -58.948490142822266,
+          -57.751163482666016,
+          -62.71172332763672,
+          -72.6775894165039,
+          -80.21025085449219,
+          -91.6460952758789,
+          -96.9807357788086,
+          -100.58865356445312,
+          -101.05191040039062,
+          -100.947021484375,
+          -99.04937744140625,
+          -96.67674255371094,
+          -95.1148910522461
+        ],
+        "spl_db": null,
+        "rew_levels": {
+          "nanotime": 701892984010666,
+          "totalSamplesProcessed": 2850816,
+          "rmsLevel": {
+            "value": -54.15890744640345,
+            "unit": "dBFS"
+          },
+          "rmsLevelAWeighted": {
+            "value": -91.65571600977869,
+            "unit": "dBFS"
+          },
+          "rmsLevelCWeighted": {
+            "value": -68.55130742773602,
+            "unit": "dBFS"
+          },
+          "rmsLevelInBand": {
+            "value": -71.83702755494646,
+            "unit": "dBFS"
+          },
+          "rmsLevelOutOfBand": {
+            "value": -108.20652355193792,
+            "unit": "dBFS"
+          },
+          "peakLevel": {
+            "value": -49.39581700781147,
+            "unit": "dBFS"
+          },
+          "PNC": 22,
+          "NCB": 23,
+          "NC": 19,
+          "NR": 21
+        },
+        "levels_dbfs": {
+          "nanotime": 701892984010666,
+          "totalSamplesProcessed": 2850816,
+          "rmsLevel": {
+            "value": -54.15890744640345,
+            "unit": "dBFS"
+          },
+          "rmsLevelAWeighted": {
+            "value": -91.65571600977869,
+            "unit": "dBFS"
+          },
+          "rmsLevelCWeighted": {
+            "value": -68.55130742773602,
+            "unit": "dBFS"
+          },
+          "rmsLevelInBand": {
+            "value": -71.83702755494646,
+            "unit": "dBFS"
+          },
+          "rmsLevelOutOfBand": {
+            "value": -108.20652355193792,
+            "unit": "dBFS"
+          },
+          "peakLevel": {
+            "value": -49.39581700781147,
+            "unit": "dBFS"
+          },
+          "PNC": 22,
+          "NCB": 23,
+          "NC": 19,
+          "NR": 21
+        },
+        "raw_dbfs": {
+          "unit": "dBFS",
+          "nanotime": 701892984010666,
+          "totalSamplesProcessed": 2850816,
+          "smoothing": "None",
+          "startFreq": 3.981071710586548,
+          "ppo": 1,
+          "magnitude": "wmvLQcJnATHCetjOwpFa7cKga6bCt0rNwsH2I8LJLWTCyhqUwsnk4MLGGUjCwVp+wr460w=="
+        },
+        "raw_spl": null,
+        "duration_seconds": 60,
+        "unit": "dBFS",
+        "analysis": {
+          "nc_estimate": null,
+          "target_nc": 20,
+          "meets_target": null,
+          "nc_status": "未作绝对声压校准，不判 NC",
+          "rms_level": -54.15890744640345,
+          "rms_unit": "dBFS",
+          "peak_dbfs": -49.39581700781147,
+          "quality_ok": true,
+          "note": "NC 取自 REW 的倍频程评级；这份报告不构成标准符合性认证。"
+        }
+      },
+      "errors": [],
+      "capture_started": "2026-12-07T17:32:18-08:00",
+      "finished": "2026-12-07T17:33:18-08:00"
+    }
+  },
+  "eq": {},
+  "measurement_scope": "noise_only",
+  "conditions": "用户确认：仅校准使用的 1 号监听音箱开机、不播放；新增两轮均保持此状态。按要求保持 C414 位置、指向和 DM3 增益与前面一致；门和空调状态未自动读取。",
+  "speaker_power_state": "only_speaker_1_on_user_confirmed",
+  "repeat_series_id": "single1_20261207",
+  "repeat_index": 1,
+  "round_number": 3
+}

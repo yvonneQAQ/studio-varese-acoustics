@@ -1,0 +1,721 @@
+{
+  "reference": {
+    "kind": "phone_provisional",
+    "phone": "iPhone 17 Pro",
+    "app": "NIOSH SLM",
+    "phone_reference_dba": 64.2,
+    "reference_frequency_hz": 1000,
+    "stable_plateau": {
+      "start_seconds": 4.042264665942639,
+      "end_seconds": 12.109096249914728,
+      "samples": 9,
+      "spread_db": 0.06416059821249576,
+      "a_weighted_dbfs": -47.12907246703508
+    },
+    "spl_minus_dbfs_offset_db": 111.32907246703508,
+    "dBFSAt94dBSPL": -17.329072467035076,
+    "tone_source": "studio_measure/runs/phone_calibration_setup_20261207/tone04_minus60",
+    "tone_input_snapshot": {
+      "/audio/status": {
+        "enabled": true,
+        "ready": true
+      },
+      "/audio/driver": {
+        "driver": "Java"
+      },
+      "/audio/samplerate": {
+        "value": 48000.0,
+        "unit": "Hz"
+      },
+      "/audio/input-cal": {
+        "currentInputSelection": "Yamaha DM3 No name 1",
+        "separateCalFileForEachInput": false,
+        "inputDeviceIsCWeighted": false,
+        "calDataAllInputs": {
+          "calFilePath": "",
+          "dBFSAt94dBSPL": -22.9897,
+          "fullScaleSineVrms": 1.0
+        }
+      },
+      "/audio/java/input-device": {
+        "device": "Yamaha DM3"
+      },
+      "/audio/java/output-device": {
+        "device": "Yamaha DM3"
+      },
+      "/audio/java/input-channel": {
+        "channel": 9
+      },
+      "/audio/java/output-channel": {
+        "channel": "L"
+      },
+      "/audio/java/output-channel-mapping": {
+        "mapping": [
+          {
+            "index": 1,
+            "hardwareChannel": 1,
+            "channelLabel": "L"
+          },
+          {
+            "index": 2,
+            "hardwareChannel": 2,
+            "channelLabel": "R"
+          },
+          {
+            "index": 3,
+            "hardwareChannel": 3,
+            "channelLabel": "C"
+          },
+          {
+            "index": 4,
+            "hardwareChannel": 4,
+            "channelLabel": "LFE"
+          },
+          {
+            "index": 5,
+            "hardwareChannel": 5,
+            "channelLabel": "BL"
+          },
+          {
+            "index": 6,
+            "hardwareChannel": 6,
+            "channelLabel": "BR"
+          },
+          {
+            "index": 7,
+            "hardwareChannel": 7,
+            "channelLabel": "SL"
+          },
+          {
+            "index": 8,
+            "hardwareChannel": 8,
+            "channelLabel": "SR"
+          },
+          {
+            "index": 9,
+            "hardwareChannel": 9,
+            "channelLabel": "Lss"
+          },
+          {
+            "index": 10,
+            "hardwareChannel": 10,
+            "channelLabel": "Rss"
+          },
+          {
+            "index": 11,
+            "hardwareChannel": 11,
+            "channelLabel": "Ltf"
+          },
+          {
+            "index": 12,
+            "hardwareChannel": 12,
+            "channelLabel": "Rtf"
+          },
+          {
+            "index": 13,
+            "hardwareChannel": 13,
+            "channelLabel": "Lts"
+          },
+          {
+            "index": 14,
+            "hardwareChannel": 14,
+            "channelLabel": "Rts"
+          },
+          {
+            "index": 15,
+            "hardwareChannel": 15,
+            "channelLabel": "Ltr"
+          },
+          {
+            "index": 16,
+            "hardwareChannel": 16,
+            "channelLabel": "Rtr"
+          },
+          {
+            "index": 17,
+            "hardwareChannel": 17,
+            "channelLabel": "Ref"
+          },
+          {
+            "index": 18,
+            "hardwareChannel": 18,
+            "channelLabel": "Ext1"
+          }
+        ]
+      },
+      "/measure/level": {
+        "value": -30.0,
+        "unit": "dBFS"
+      },
+      "/measure/sweep/configuration": {
+        "startFrequency": 20,
+        "endFrequency": 20000,
+        "length": "256k",
+        "fillSilenceWithDither": false
+      },
+      "/rta/configuration": {
+        "mode": "Spectrum",
+        "smoothing": "None",
+        "fftLength": "64k",
+        "window": "Hann",
+        "averaging": "None",
+        "stopAt": false,
+        "stopAtValue": 100,
+        "maximumOverlap": "50%",
+        "calcDistortionEnabled": false,
+        "restartCaptureOnGeneratorChange": false,
+        "stopGeneratorWithRTA": false,
+        "use64BitFFT": true,
+        "adjustRTALevels": false,
+        "fundamentalFromSineGen": true
+      }
+    },
+    "absolute_accuracy_verified": false,
+    "noise_floor_verified": false,
+    "uncertainty": "手机绝对误差、话筒频响、两支麦克风位置差和测量链自噪未量化。"
+  },
+  "raw_frequency_hz": [
+    3.981071710586548,
+    7.962143421173096,
+    15.924286842346191,
+    31.848573684692383,
+    63.697147369384766,
+    127.39429473876953,
+    254.78858947753906,
+    509.5771789550781,
+    1019.1543579101562,
+    2038.3087158203125,
+    4076.617431640625,
+    8153.23486328125,
+    16306.4697265625
+  ],
+  "rounds": [
+    {
+      "id": "R1",
+      "label": "原音箱开机基线（数量未记录）",
+      "source": "studio_measure/runs/noise_20261207T1655200800",
+      "estimate": {
+        "frequency_hz": [
+          63.0,
+          125.0,
+          250.0,
+          500.0,
+          1000.0,
+          2000.0,
+          4000.0,
+          8000.0
+        ],
+        "estimated_octave_spl_db": [
+          31.18328999633195,
+          19.536668292230388,
+          14.088906756585857,
+          10.492158404535076,
+          10.271493426507732,
+          10.153848162835857,
+          12.016282550042888,
+          13.925385943597576
+        ],
+        "estimated_a_weighted_level_dba": 19.281180476884863,
+        "a_level_method": "由整段平均倍频程能量合成的 A 计权近似值；非标准宽带 LAeq 实测",
+        "nc": {
+          "label": "约 NC18（手机临时估算）",
+          "interpolated_nc": 17.925385943597576,
+          "limiting_band_hz": 8000.0,
+          "meets_target_verified": null,
+          "margin_below_nc15_db": [
+            15.81671000366805,
+            16.463331707769612,
+            14.911093243414143,
+            11.507841595464924,
+            6.728506573492268,
+            3.846151837164143,
+            -0.016282550042888033,
+            -2.9253859435975755
+          ],
+          "margin_below_nc20_db": [
+            19.81671000366805,
+            20.463331707769612,
+            18.911093243414143,
+            15.507841595464924,
+            11.728506573492268,
+            8.846151837164143,
+            4.983717449957112,
+            2.0746140564024245
+          ]
+        },
+        "duration_seconds": 60.0,
+        "source_created": "2026-12-07T16:58:01-08:00",
+        "speaker_state": "on_user_confirmed",
+        "assumption": "话筒、指向、模拟和数字增益从两轮底噪到参考音保持不变；物理设置未自动读取。"
+      },
+      "raw_dbfs": [
+        -58.77801513671875,
+        -58.227882385253906,
+        -63.839500427246094,
+        -73.144287109375,
+        -80.14578247070312,
+        -91.79240417480469,
+        -97.24016571044922,
+        -100.8369140625,
+        -101.05757904052734,
+        -101.17522430419922,
+        -99.31278991699219,
+        -97.4036865234375,
+        -96.29342651367188
+      ],
+      "converted_nominal_frequency_hz": [
+        31.5,
+        63.0,
+        125.0,
+        250.0,
+        500.0,
+        1000.0,
+        2000.0,
+        4000.0,
+        8000.0,
+        16000.0
+      ],
+      "converted_source_frequency_hz": [
+        31.848573684692383,
+        63.697147369384766,
+        127.39429473876953,
+        254.78858947753906,
+        509.5771789550781,
+        1019.1543579101562,
+        2038.3087158203125,
+        4076.617431640625,
+        8153.23486328125,
+        16306.4697265625
+      ],
+      "estimated_spl_db": [
+        38.184785357660076,
+        31.18328999633195,
+        19.536668292230388,
+        14.088906756585857,
+        10.492158404535076,
+        10.271493426507732,
+        10.153848162835857,
+        12.016282550042888,
+        13.925385943597576,
+        15.0356459533632
+      ],
+      "repeat_series_id": null,
+      "capture_started": "2026-12-07T16:58:06-08:00",
+      "capture_finished": "2026-12-07T16:59:06-08:00",
+      "rew_input_cal": {
+        "currentInputSelection": "Yamaha DM3 No name 1",
+        "separateCalFileForEachInput": false,
+        "inputDeviceIsCWeighted": false,
+        "calDataAllInputs": {
+          "calFilePath": "",
+          "dBFSAt94dBSPL": -22.9897,
+          "fullScaleSineVrms": 1.0
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "label": "音箱全关",
+      "source": "studio_measure/runs/noise_speakers_off_20261207_01",
+      "estimate": {
+        "frequency_hz": [
+          63.0,
+          125.0,
+          250.0,
+          500.0,
+          1000.0,
+          2000.0,
+          4000.0,
+          8000.0
+        ],
+        "estimated_octave_spl_db": [
+          32.06737660521867,
+          18.819306842035076,
+          13.051164141839763,
+          9.214913836663982,
+          8.851975909417888,
+          7.467751971429607,
+          8.419961444085857,
+          10.5518813049257
+        ],
+        "estimated_a_weighted_level_dba": 16.908660912855346,
+        "a_level_method": "由整段平均倍频程能量合成的 A 计权近似值；非标准宽带 LAeq 实测",
+        "nc": {
+          "label": "约 NC15 或更低（手机临时估算）",
+          "curve_upper_bound": 15,
+          "meets_target_verified": null,
+          "margin_below_nc15_db": [
+            14.93262339478133,
+            17.180693157964924,
+            15.948835858160237,
+            12.785086163336018,
+            8.148024090582112,
+            6.532248028570393,
+            3.580038555914143,
+            0.44811869507429947
+          ],
+          "margin_below_nc20_db": [
+            18.93262339478133,
+            21.180693157964924,
+            19.948835858160237,
+            16.785086163336018,
+            13.148024090582112,
+            11.532248028570393,
+            8.580038555914143,
+            5.4481186950742995
+          ]
+        },
+        "duration_seconds": 60,
+        "source_created": "2026-12-07T17:02:44-08:00",
+        "speaker_state": "off_user_confirmed",
+        "assumption": "话筒、指向、模拟和数字增益从两轮底噪到参考音保持不变；物理设置未自动读取。"
+      },
+      "raw_dbfs": [
+        -59.09684753417969,
+        -57.86583709716797,
+        -63.11412048339844,
+        -73.58740234375,
+        -79.2616958618164,
+        -92.509765625,
+        -98.27790832519531,
+        -102.1141586303711,
+        -102.47709655761719,
+        -103.86132049560547,
+        -102.90911102294922,
+        -100.77719116210938,
+        -99.0423583984375
+      ],
+      "converted_nominal_frequency_hz": [
+        31.5,
+        63.0,
+        125.0,
+        250.0,
+        500.0,
+        1000.0,
+        2000.0,
+        4000.0,
+        8000.0,
+        16000.0
+      ],
+      "converted_source_frequency_hz": [
+        31.848573684692383,
+        63.697147369384766,
+        127.39429473876953,
+        254.78858947753906,
+        509.5771789550781,
+        1019.1543579101562,
+        2038.3087158203125,
+        4076.617431640625,
+        8153.23486328125,
+        16306.4697265625
+      ],
+      "estimated_spl_db": [
+        37.741670123285076,
+        32.06737660521867,
+        18.819306842035076,
+        13.051164141839763,
+        9.214913836663982,
+        8.851975909417888,
+        7.467751971429607,
+        8.419961444085857,
+        10.5518813049257,
+        12.286714068597576
+      ],
+      "repeat_series_id": null,
+      "capture_started": "2026-12-07T17:02:49-08:00",
+      "capture_finished": "2026-12-07T17:03:49-08:00",
+      "rew_input_cal": {
+        "currentInputSelection": "Yamaha DM3 No name 1",
+        "separateCalFileForEachInput": false,
+        "inputDeviceIsCWeighted": false,
+        "calDataAllInputs": {
+          "calFilePath": "",
+          "dBFSAt94dBSPL": -22.9897,
+          "fullScaleSineVrms": 1.0
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "label": "仅 1 号音箱开机 · 新增第 1 轮",
+      "source": "studio_measure/runs/noise_repeat_single1_20261207_01",
+      "estimate": {
+        "frequency_hz": [
+          63.0,
+          125.0,
+          250.0,
+          500.0,
+          1000.0,
+          2000.0,
+          4000.0,
+          8000.0
+        ],
+        "estimated_octave_spl_db": [
+          31.118821612542888,
+          19.68297719115617,
+          14.348336688226482,
+          10.74041890258195,
+          10.27716206664445,
+          10.382050982660076,
+          12.279695025628826,
+          14.652329913324138
+        ],
+        "estimated_a_weighted_level_dba": 19.682623106969743,
+        "a_level_method": "由整段平均倍频程能量合成的 A 计权近似值；非标准宽带 LAeq 实测",
+        "nc": {
+          "label": "约 NC19（手机临时估算）",
+          "interpolated_nc": 18.652329913324138,
+          "limiting_band_hz": 8000.0,
+          "meets_target_verified": null,
+          "margin_below_nc15_db": [
+            15.881178387457112,
+            16.31702280884383,
+            14.651663311773518,
+            11.25958109741805,
+            6.7228379333555495,
+            3.6179490173399245,
+            -0.27969502562882553,
+            -3.652329913324138
+          ],
+          "margin_below_nc20_db": [
+            19.881178387457112,
+            20.31702280884383,
+            18.651663311773518,
+            15.25958109741805,
+            11.72283793335555,
+            8.617949017339924,
+            4.7203049743711745,
+            1.347670086675862
+          ]
+        },
+        "duration_seconds": 60,
+        "source_created": "2026-12-07T17:32:13-08:00",
+        "speaker_state": "only_speaker_1_on_user_confirmed",
+        "assumption": "话筒、指向、模拟和数字增益从两轮底噪到参考音保持不变；物理设置未自动读取。"
+      },
+      "raw_dbfs": [
+        -58.948490142822266,
+        -57.751163482666016,
+        -62.71172332763672,
+        -72.6775894165039,
+        -80.21025085449219,
+        -91.6460952758789,
+        -96.9807357788086,
+        -100.58865356445312,
+        -101.05191040039062,
+        -100.947021484375,
+        -99.04937744140625,
+        -96.67674255371094,
+        -95.1148910522461
+      ],
+      "converted_nominal_frequency_hz": [
+        31.5,
+        63.0,
+        125.0,
+        250.0,
+        500.0,
+        1000.0,
+        2000.0,
+        4000.0,
+        8000.0,
+        16000.0
+      ],
+      "converted_source_frequency_hz": [
+        31.848573684692383,
+        63.697147369384766,
+        127.39429473876953,
+        254.78858947753906,
+        509.5771789550781,
+        1019.1543579101562,
+        2038.3087158203125,
+        4076.617431640625,
+        8153.23486328125,
+        16306.4697265625
+      ],
+      "estimated_spl_db": [
+        38.65148305053117,
+        31.118821612542888,
+        19.68297719115617,
+        14.348336688226482,
+        10.74041890258195,
+        10.27716206664445,
+        10.382050982660076,
+        12.279695025628826,
+        14.652329913324138,
+        16.214181414788982
+      ],
+      "repeat_series_id": "single1_20261207",
+      "capture_started": "2026-12-07T17:32:18-08:00",
+      "capture_finished": "2026-12-07T17:33:18-08:00",
+      "rew_input_cal": {
+        "currentInputSelection": "Yamaha DM3 No name 1",
+        "separateCalFileForEachInput": false,
+        "inputDeviceIsCWeighted": false,
+        "calDataAllInputs": {
+          "calFilePath": "",
+          "dBFSAt94dBSPL": -17.329072467035076,
+          "fullScaleSineVrms": 1.0
+        }
+      }
+    },
+    {
+      "id": "R4",
+      "label": "仅 1 号音箱开机 · 新增第 2 轮",
+      "source": "studio_measure/runs/noise_repeat_single1_20261207_02",
+      "estimate": {
+        "frequency_hz": [
+          63.0,
+          125.0,
+          250.0,
+          500.0,
+          1000.0,
+          2000.0,
+          4000.0,
+          8000.0
+        ],
+        "estimated_octave_spl_db": [
+          31.005349627679607,
+          20.135911456292888,
+          15.929833880609294,
+          11.169206134027263,
+          10.276925555413982,
+          10.432908526605388,
+          12.32390736693742,
+          14.694444171136638
+        ],
+        "estimated_a_weighted_level_dba": 19.810492837269337,
+        "a_level_method": "由整段平均倍频程能量合成的 A 计权近似值；非标准宽带 LAeq 实测",
+        "nc": {
+          "label": "约 NC19（手机临时估算）",
+          "interpolated_nc": 18.694444171136638,
+          "limiting_band_hz": 8000.0,
+          "meets_target_verified": null,
+          "margin_below_nc15_db": [
+            15.994650372320393,
+            15.864088543707112,
+            13.070166119390706,
+            10.830793865972737,
+            6.723074444586018,
+            3.567091473394612,
+            -0.3239073669374193,
+            -3.694444171136638
+          ],
+          "margin_below_nc20_db": [
+            19.994650372320393,
+            19.864088543707112,
+            17.070166119390706,
+            14.830793865972737,
+            11.723074444586018,
+            8.567091473394612,
+            4.676092633062581,
+            1.305555828863362
+          ]
+        },
+        "duration_seconds": 60,
+        "source_created": "2026-12-07T17:33:18-08:00",
+        "speaker_state": "only_speaker_1_on_user_confirmed",
+        "assumption": "话筒、指向、模拟和数字增益从两轮底噪到参考音保持不变；物理设置未自动读取。"
+      },
+      "raw_dbfs": [
+        -58.89627456665039,
+        -58.04230499267578,
+        -63.292938232421875,
+        -73.70063781738281,
+        -80.32372283935547,
+        -91.19316101074219,
+        -95.39923858642578,
+        -100.15986633300781,
+        -101.0521469116211,
+        -100.89616394042969,
+        -99.00516510009766,
+        -96.63462829589844,
+        -95.12718963623047
+      ],
+      "converted_nominal_frequency_hz": [
+        31.5,
+        63.0,
+        125.0,
+        250.0,
+        500.0,
+        1000.0,
+        2000.0,
+        4000.0,
+        8000.0,
+        16000.0
+      ],
+      "converted_source_frequency_hz": [
+        31.848573684692383,
+        63.697147369384766,
+        127.39429473876953,
+        254.78858947753906,
+        509.5771789550781,
+        1019.1543579101562,
+        2038.3087158203125,
+        4076.617431640625,
+        8153.23486328125,
+        16306.4697265625
+      ],
+      "estimated_spl_db": [
+        37.62843464965226,
+        31.005349627679607,
+        20.135911456292888,
+        15.929833880609294,
+        11.169206134027263,
+        10.276925555413982,
+        10.432908526605388,
+        12.32390736693742,
+        14.694444171136638,
+        16.201882830804607
+      ],
+      "repeat_series_id": "single1_20261207",
+      "capture_started": "2026-12-07T17:33:23-08:00",
+      "capture_finished": "2026-12-07T17:34:24-08:00",
+      "rew_input_cal": {
+        "currentInputSelection": "Yamaha DM3 No name 1",
+        "separateCalFileForEachInput": false,
+        "inputDeviceIsCWeighted": false,
+        "calDataAllInputs": {
+          "calFilePath": "",
+          "dBFSAt94dBSPL": -17.329072467035076,
+          "fullScaleSineVrms": 1.0
+        }
+      }
+    }
+  ],
+  "repeatability": {
+    "single1_20261207": {
+      "rounds": [
+        "R3",
+        "R4"
+      ],
+      "band_span_db": [
+        0.11347198486328125,
+        0.45293426513671875,
+        1.5814971923828125,
+        0.4287872314453125,
+        0.00023651123046875,
+        0.0508575439453125,
+        0.04421234130859375,
+        0.0421142578125
+      ],
+      "frequency_hz": [
+        63.0,
+        125.0,
+        250.0,
+        500.0,
+        1000.0,
+        2000.0,
+        4000.0,
+        8000.0
+      ],
+      "maximum_band_span_db": 1.5814971923828125,
+      "maximum_band_span_frequency_hz": 250.0,
+      "a_weighted_span_db": 0.1278697302995937,
+      "one_to_eight_khz_maximum_span_db": 0.0508575439453125,
+      "note": "仅对明确保持同一设备状态的组计算；这是短期重复性，未验证绝对精度。"
+    }
+  },
+  "all_formal_nc_verdicts": null,
+  "method": "每轮均从原始 dBFS 加同一个手机偏移量一次；允许采集前后存入了同一参考的 REW 校准参数。",
+  "limitation": "依赖话筒、指向、模拟与数字增益保持不变。不同音箱电源状态不合并为重复样本。"
+}

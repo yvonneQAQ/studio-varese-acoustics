@@ -1,0 +1,25 @@
+{
+  "record_type": "user_reported_phone_noise_measurement",
+  "reported_date": "2026-12-07",
+  "timezone": "America/Los_Angeles",
+  "intended_condition": "房间背景声；用户计划关闭调音台等设备后用手机测量",
+  "equipment_state_independently_verified": false,
+  "phone_model": "Apple iPhone 17 Pro",
+  "app": null,
+  "duration_seconds": null,
+  "hvac_state": null,
+  "calibration_status": "unknown",
+  "readings": {
+    "LAeq_dBA": 23.3,
+    "Lmax_dB": 26.7,
+    "Lmax_frequency_weighting": "unconfirmed",
+    "Lmax_time_weighting": "unconfirmed",
+    "LCpeak_dBC": 45.7,
+    "TWA_dBA": null
+  },
+  "notes": [
+    "数值来自用户口述，未读取手机原始文件。",
+    "用户询问 TWA 的含义，未提供其数值。",
+    "仅作为手机初步测量记录，不作为 REW 的 SPL 校准或 NC 等级判定。"
+  ]
+}

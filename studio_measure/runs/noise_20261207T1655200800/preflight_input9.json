@@ -1,0 +1,48 @@
+{
+  "/audio/java/input-device": {
+    "device": "Yamaha DM3"
+  },
+  "/audio/java/input": {
+    "input": "No name 1"
+  },
+  "/audio/java/input-channel": {
+    "channel": 9
+  },
+  "/input-levels/commands": [
+    "Start",
+    "Stop"
+  ],
+  "/input-levels/units": [
+    "SPL",
+    "dBFS",
+    "dBu",
+    "dBV",
+    "dBW",
+    "V",
+    "W"
+  ],
+  "/rta/configuration/modes": [
+    "Spectrum",
+    "RTA 1/1 octave",
+    "RTA 1/2 octave",
+    "RTA 1/3 octave",
+    "RTA 1/6 octave",
+    "RTA 1/12 octave",
+    "RTA 1/24 octave",
+    "RTA 1/48 octave"
+  ],
+  "/rta/configuration/averaging-choices": [
+    "None",
+    "2",
+    "4",
+    "8",
+    "16",
+    "32",
+    "Exponential 0.50",
+    "Exponential 0.75",
+    "Exponential 0.88",
+    "Exponential 0.94",
+    "Exponential 0.97",
+    "Forever"
+  ]
+}

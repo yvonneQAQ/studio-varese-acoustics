@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studio-rew-runner"
+version = "0.1.0"
+description = "Guided noise, IR and before/after speaker EQ measurements using rew-iqc"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31,<3", "numpy>=1.26,<3", "scipy>=1.11,<2", "matplotlib>=3.8,<4"]
+
+[project.scripts]
+studio-measure = "studio_runner.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["studio_runner*"]
+
+[tool.setuptools.package-data]
+studio_runner = ["_vendor/REW_IQC_LICENSE", "_vendor/UPSTREAM.json"]

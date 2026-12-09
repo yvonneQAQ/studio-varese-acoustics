@@ -1,0 +1,51 @@
+{
+  "reason": "用户要求重来；以下两条不计入正式结果",
+  "measurements": {
+    "1": {
+      "title": "L 房间整体的混响、反射及空间差异\t2 个声源位置 × 6",
+      "notes": "",
+      "date": "2026-Dec-07 18:48:49",
+      "uuid": "e8dc8e4d-d7dd-4680-aac4-34919e09c1a0",
+      "startFreq": 20.141602,
+      "endFreq": 19999.879,
+      "inverted": false,
+      "sampleRate": 48000.0,
+      "rewVersion": "V5.40 beta 155",
+      "timingReference": "No timing reference",
+      "signalToNoisedB": 10.643273199621206,
+      "splOffsetdB": 114.33937246703508,
+      "alignSPLOffsetdB": 0.0,
+      "cumulativeIRShiftSeconds": 0.0,
+      "clockAdjustmentPPM": 0.0,
+      "timeOfIRStartSeconds": -0.00010416666666666666,
+      "timeOfIRPeakSeconds": 0.0,
+      "micCalPath": "No cal file",
+      "soundcardCalPath": "No cal file",
+      "colour": 14027520,
+      "onOverlay": true
+    },
+    "2": {
+      "title": "L 房间整体的混响、反射及空间差异\t2 个声源位置 × 6",
+      "notes": "",
+      "date": "2026-Dec-07 18:49:38",
+      "uuid": "5cd9b208-155d-49c5-8964-ba9c026a8b97",
+      "startFreq": 20.141602,
+      "endFreq": 19999.879,
+      "inverted": false,
+      "sampleRate": 48000.0,
+      "rewVersion": "V5.40 beta 155",
+      "timingReference": "No timing reference",
+      "signalToNoisedB": 32.4943127043682,
+      "splOffsetdB": 114.33937246703508,
+      "alignSPLOffsetdB": 0.0,
+      "cumulativeIRShiftSeconds": 0.0,
+      "clockAdjustmentPPM": 0.0,
+      "timeOfIRStartSeconds": -0.00010416666666666666,
+      "timeOfIRPeakSeconds": 0.0,
+      "micCalPath": "No cal file",
+      "soundcardCalPath": "No cal file",
+      "colour": 1804331,
+      "onOverlay": true
+    }
+  }
+}

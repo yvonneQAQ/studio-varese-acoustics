@@ -1,0 +1,230 @@
+<div id="room-ir-survey-v1">
+  <style>
+    #room-ir-survey-v1 { display:grid;gap:calc(var(--font-size-base) * 1);color:var(--foreground); }
+    #room-ir-survey-v1 .survey-heading { padding-inline-end:90px; }
+    #room-ir-survey-v1 [hidden] { display:none !important; }
+    #room-ir-survey-v1 .survey-fields { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--font-size-base) * .75); }
+    #room-ir-survey-v1 .survey-fields label { min-width:0; }
+    #room-ir-survey-v1 .survey-row { display:flex;flex-wrap:wrap;align-items:center;gap:calc(var(--font-size-base) * .75); }
+    #room-ir-survey-v1 .survey-map { display:block;width:100%;touch-action:none;user-select:none; }
+    #room-ir-survey-v1 .survey-map text { fill:var(--foreground);font-weight:400; }
+    #room-ir-survey-v1 .survey-map .minor { fill:var(--muted-foreground); }
+    #room-ir-survey-v1 .survey-map .wall { stroke:var(--muted-foreground);stroke-width:1.5;fill:none; }
+    #room-ir-survey-v1 .survey-map .grid { stroke:var(--border);stroke-width:1;opacity:.5;pointer-events:none; }
+    #room-ir-survey-v1 .survey-map .ray { stroke:var(--border);stroke-width:1;pointer-events:none; }
+    #room-ir-survey-v1 .survey-map .chosen-ray { stroke:var(--muted-foreground);stroke-width:1.5;pointer-events:none; }
+    #room-ir-survey-v1 .survey-map .source { stroke:var(--viz-series-1);fill:var(--viz-series-1);fill-opacity:.16;stroke-width:1.5; }
+    #room-ir-survey-v1 .survey-map .receiver { stroke:var(--viz-series-2);fill:var(--viz-series-2);fill-opacity:.16;stroke-width:1.5; }
+    #room-ir-survey-v1 .survey-map .source-direction { stroke:var(--viz-series-1);stroke-width:2;pointer-events:none; }
+    #room-ir-survey-v1 .survey-map .mic-direction { stroke:var(--viz-series-2);stroke-width:1.5;pointer-events:none; }
+    #room-ir-survey-v1 .survey-map .ring { stroke:var(--foreground);stroke-width:1;fill:none;opacity:.6;pointer-events:none; }
+    #room-ir-survey-v1 .survey-map .hit { fill:transparent;stroke:none;cursor:grab; }
+    #room-ir-survey-v1 .survey-map .rotate-dot { fill:var(--foreground);stroke:none; }
+    #room-ir-survey-v1 .survey-map .selected-label { font-weight:500; }
+    @media(max-width:480px) { #room-ir-survey-v1 .survey-fields { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  </style>
+  <h3 class="survey-heading">房间 IR · 2 处声源 × 6 个麦位</h3>
+  <div class="viz-row text-small"><span>200 × 240 inch · 高 100 inch</span><span class="viz-badge">起始方案 · 尚未测量</span></div>
+  <div class="viz-controls">
+    <label class="form-label">当前声源位置<select class="form-select" data-control="active-source"><option value="S1">S1 · 前侧</option><option value="S2">S2 · 后侧</option></select></label>
+    <label class="form-label">单位<select class="form-select" data-control="unit"><option value="inch">inch</option><option value="cm">cm</option></select></label>
+  </div>
+  <svg class="survey-map" role="img" aria-label="两处声源与六个话筒测点的可拖动俯视图；数字输入支持键盘操作"></svg>
+  <div class="survey-row text-small"><span>□ 同一只 LYD 7 的两个摆放位置</span><span>○ C414 胶囊测点</span></div>
+  <div class="tabular-nums" data-value="pair" aria-live="polite"></div>
+  <div class="text-small text-muted" data-value="facing"></div>
+  <div class="viz-controls">
+    <label class="form-label">编辑点位<select class="form-select" data-control="selected"><option>S1</option><option>S2</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option><option>P5</option><option>P6</option></select></label>
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-control="lock"><span class="form-check-label">固定两处声源</span></label>
+  </div>
+  <div class="survey-fields">
+    <label class="form-label">距左墙 x <span data-unit></span><input class="form-control" type="number" min="0" step="0.1" data-edit="x" inputmode="decimal"></label>
+    <label class="form-label">距前墙 y <span data-unit></span><input class="form-control" type="number" min="0" step="0.1" data-edit="y" inputmode="decimal"></label>
+    <label class="form-label">离地高度 z <span data-unit></span><input class="form-control" type="number" min="0" step="0.1" data-edit="z" inputmode="decimal"></label>
+    <label class="form-label" data-section="yaw">音箱朝向 °<input class="form-control" type="number" min="0" max="359.9" step="0.1" data-edit="yaw" inputmode="decimal"></label>
+    <label class="form-label" data-section="pitch">音箱俯仰 °<input class="form-control" type="number" min="-90" max="90" step="0.1" data-edit="pitch" inputmode="decimal"></label>
+  </div>
+  <div class="survey-row"><button class="btn" type="button" data-action="aim">所选音箱朝向麦位中央</button><span class="text-small text-muted">0° 前墙，90° 右墙，180° 后墙；俯仰正值向上</span></div>
+  <details open><summary>全部点位与朝向</summary><div class="table-responsive"><table class="table table-sm"><thead><tr><th>点位</th><th class="text-end">x</th><th class="text-end">y</th><th class="text-end">高度</th><th class="text-end">朝向</th></tr></thead><tbody data-value="rows"></tbody></table></div></details>
+  <div class="text-small text-muted">音箱以高低音单元之间的声轴点定位；话筒以胶囊中心定位。朝向建议随当前声源更新。</div>
+  <hr>
+  <label class="form-check"><input class="form-check-input" type="checkbox" data-control="ready"><span class="form-check-label">现场已摆到当前选中的声源与麦位组合</span></label>
+  <div class="survey-row"><button class="btn btn-primary" type="button" data-action="send">发送这套布置方案</button><span class="text-small text-muted">12 组路径，每组 2 次，共 24 次扫频</span></div>
+  <div class="text-small" role="status" aria-live="polite" data-value="message"></div>
+  <div data-section="fallback" hidden><label class="form-label">可复制回对话的记录<textarea class="form-control" rows="7" readonly></textarea></label></div>
+  <script type="application/json" id="room-ir-survey-seed">
+    {"schema":"room-ir-survey/v1","room_cm":{"width":508,"length":609.6,"height":254},"sources":[{"id":"S1","x":110,"y":110,"z":120,"yaw":143.4,"pitch":0},{"id":"S2","x":390,"y":470,"z":120,"yaw":320.7,"pitch":0}],"receivers":[{"id":"P1","x":125,"y":235,"z":120},{"id":"P2","x":245,"y":255,"z":120},{"id":"P3","x":375,"y":225,"z":120},{"id":"P4","x":135,"y":375,"z":120},{"id":"P5","x":265,"y":365,"z":120},{"id":"P6","x":365,"y":350,"z":120}]}
+  </script>
+</div>
+<script>
+(() => {
+  const root=document.getElementById('room-ir-survey-v1'),svg=root.querySelector('.survey-map');
+  const seed=JSON.parse(document.getElementById('room-ir-survey-seed').textContent);
+  const room=seed.room_cm,copy=x=>JSON.parse(JSON.stringify(x));
+  const normal=x=>((x%360)+360)%360,clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+  const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI;
+  const query=(kind,id)=>root.querySelector(`[data-${kind}="${id}"]`);
+  let data=copy(seed),active='S1',selected='P1',unit='inch',locked=false,ready=false,revision=0;
+  let scale=1,origin={x:0,y:0},width=0,drag=null;
+  const all=()=>[...data.sources,...data.receivers],find=id=>all().find(p=>p.id===id);
+  const format=v=>Number(v).toFixed(1).replace(/\.0$/,'');
+  const toUnit=v=>unit==='inch'?v/2.54:v,fromUnit=v=>unit==='inch'?v*2.54:v;
+  const metres=v=>`${format(v/100)} m`;
+  const angle=(a,b)=>normal(deg(Math.atan2(b.x-a.x,-(b.y-a.y))));
+  const pairPoint=()=>selected.startsWith('P')?find(selected):find('P1');
+  function pair(){
+    const a=find(active),b=pairPoint(),dx=b.x-a.x,dy=b.y-a.y,dz=b.z-a.z;
+    const horizontal=Math.hypot(dx,dy),distance=Math.hypot(horizontal,dz);
+    const bearing=angle(a,b),micFacing=angle(b,a);
+    const offAxis=distance>1e-6?deg(Math.acos(clamp((Math.sin(rad(a.yaw))*Math.cos(rad(a.pitch))*dx-Math.cos(rad(a.yaw))*Math.cos(rad(a.pitch))*dy+Math.sin(rad(a.pitch))*dz)/distance,-1,1))):null;
+    return {source_id:a.id,receiver_id:b.id,distance_cm:distance,horizontal_distance_cm:horizontal,
+      source_yaw_degrees:a.yaw,source_pitch_degrees:a.pitch,microphone_yaw_suggestion_degrees:micFacing,
+      microphone_pitch_suggestion_degrees:horizontal>1e-6?deg(Math.atan2(-dz,horizontal)):0,
+      source_off_axis_degrees:offAxis};
+  }
+  function pack(){return {...copy(data),revision,coordinate_origin:'front-left-floor',coordinate_unit:'cm',
+    yaw_convention:'0=front (-y), 90=right (+x), clockwise',pitch_convention:'positive=up',
+    loudspeaker:{model:'Dynaudio LYD 7',physical_speaker_count:1,usb_output:1,reference:'manufacturer acoustic axis'},
+    microphone:{model:'AKG C414 XLS',usb_input:9,reference:'capsule centre'},
+    active_source:active,current_pair:pair(),ready_pair:ready?`${active}-${pairPoint().id}`:null,
+    source_orientation_policy:'fixed for all receivers within each source position',
+    microphone_orientation_policy:'face active source as a consistent reference',
+    independent_repeats_per_pair:2,planned_sweeps:24,completed_sweeps:0,
+    position_status:'proposed; only ready_pair has been declared physically ready'};}
+  function persist(){
+    revision=Math.max(Date.now(),revision+1);
+    if(typeof window.openai?.setWidgetState==='function')window.openai.setWidgetState({modelContent:pack(),privateContent:{selected,unit,locked}}).catch(()=>{});
+  }
+  function restore(snapshot,initial=false){
+    const value=snapshot?.modelContent;if(value?.schema!==seed.schema)return;
+    const nextRevision=Number(value.revision)||0;if(!initial&&nextRevision<=revision)return;
+    if(!Array.isArray(value.sources)||!Array.isArray(value.receivers)||value.sources.length!==2||value.receivers.length!==6)return;
+    const incoming=[...value.sources,...value.receivers],expected=[...seed.sources,...seed.receivers];
+    if(!expected.every(p=>incoming.some(q=>q.id===p.id&&[q.x,q.y,q.z].every(Number.isFinite))))return;
+    data={schema:seed.schema,room_cm:room,sources:copy(value.sources),receivers:copy(value.receivers)};
+    for(const item of all()){
+      item.x=clamp(item.x,0,room.width);item.y=clamp(item.y,0,room.length);item.z=clamp(item.z,0,room.height);
+      if(item.id.startsWith('S')){item.yaw=Number.isFinite(item.yaw)?normal(item.yaw):0;item.pitch=Number.isFinite(item.pitch)?clamp(item.pitch,-90,90):0;}
+    }
+    revision=nextRevision;active=['S1','S2'].includes(value.active_source)?value.active_source:'S1';
+    selected=incoming.some(p=>p.id===snapshot.privateContent?.selected)?snapshot.privateContent.selected:'P1';
+    unit=snapshot.privateContent?.unit==='inch'?'inch':'cm';locked=snapshot.privateContent?.locked===true;
+    ready=value.ready_pair===`${active}-${pairPoint().id}`;
+  }
+  function invalidate(){ready=false;}
+  function message(value){query('value','message').textContent=value;}
+  const NS='http://www.w3.org/2000/svg';
+  function el(tag,attrs={},text){const e=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,String(v));if(text!==undefined)e.textContent=text;return e;}
+  function draw(){
+    width=Math.max(280,Math.round(root.getBoundingClientRect().width));
+    const w=Math.min(width-128,350),h=w*room.length/room.width;
+    scale=w/room.width;origin={x:(width-w)/2,y:64};
+    svg.setAttribute('viewBox',`0 0 ${width} ${h+138}`);svg.style.height=`${h+138}px`;svg.replaceChildren();
+    svg.append(el('title',{},'两处声源和六个麦位，左前角为坐标原点'));
+    svg.append(el('desc',{},'同一只音箱依次搬至 S1 和 S2；每处测六个麦位。方形为声源位置，圆形为话筒位置。'));
+    for(let x=50;x<room.width;x+=50)svg.append(el('line',{x1:origin.x+x*scale,x2:origin.x+x*scale,y1:origin.y,y2:origin.y+h,class:'grid'}));
+    for(let y=50;y<room.length;y+=50)svg.append(el('line',{x1:origin.x,x2:origin.x+w,y1:origin.y+y*scale,y2:origin.y+y*scale,class:'grid'}));
+    svg.append(el('rect',{x:origin.x,y:origin.y,width:w,height:h,class:'wall'}));
+    svg.append(el('text',{x:width/2,y:22,'text-anchor':'middle'},'前墙 · y = 0'));
+    svg.append(el('text',{x:width/2,y:origin.y+h+47,'text-anchor':'middle'},`后墙 · 宽 ${format(toUnit(room.width))} ${unit}`));
+    const tx=origin.x-38,ty=origin.y+h/2;
+    svg.append(el('text',{x:tx,y:ty,transform:`rotate(-90 ${tx} ${ty})`,'text-anchor':'middle',class:'minor'},`左墙 · 长 ${format(toUnit(room.length))} ${unit}`));
+    const ticks=width<430?[0,254,508]:[0,127,254,381,508];
+    for(const x of ticks)svg.append(el('text',{x:origin.x+x*scale,y:origin.y+h+23,'text-anchor':'middle',class:'minor text-small'},format(toUnit(x))));
+    const pos=p=>({x:origin.x+p.x*scale,y:origin.y+p.y*scale}),a=pos(find(active));
+    for(const p of data.receivers){const b=pos(p);svg.append(el('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:p.id===pairPoint().id?'chosen-ray':'ray'}));}
+    const ordered=all().filter(p=>p.id!==selected).concat(find(selected));
+    for(const p of ordered){
+      const point=pos(p),source=p.id.startsWith('S'),g=el('g',{'data-point':p.id}),ghost=source&&p.id!==active;
+      if(p.id===selected)g.append(el('circle',{cx:point.x,cy:point.y,r:19,class:'ring'}));
+      if(source)g.append(el('rect',{x:point.x-9,y:point.y-9,width:18,height:18,transform:`rotate(${p.yaw} ${point.x} ${point.y})`,class:'source','fill-opacity':ghost?.05:.16,'stroke-dasharray':ghost?'3 3':'none'}));
+      else g.append(el('circle',{cx:point.x,cy:point.y,r:8,class:'receiver'}));
+      const yaw=source?p.yaw:angle(p,find(active)),dx=Math.sin(rad(yaw)),dy=-Math.cos(rad(yaw));
+      g.append(el('line',{x1:point.x,y1:point.y,x2:point.x+dx*(source?28:18),y2:point.y+dy*(source?28:18),class:source?'source-direction':'mic-direction'}));
+      g.append(el('text',{x:clamp(point.x+21,origin.x+18,origin.x+w-14),y:point.y-15,'text-anchor':'middle','pointer-events':'none',class:p.id===selected?'selected-label':''},p.id));
+      g.append(el('circle',{cx:point.x,cy:point.y,r:18,class:'hit','data-drag':p.id,'data-tooltip':`${p.id}: x ${format(toUnit(p.x))}, y ${format(toUnit(p.y))} ${unit}`}));
+      if(source&&p.id===selected&&!locked){
+        const rx=point.x+dx*43,ry=point.y+dy*43;
+        g.append(el('circle',{cx:rx,cy:ry,r:5,class:'rotate-dot'}));
+        g.append(el('circle',{cx:rx,cy:ry,r:17,class:'hit','data-rotate':p.id,'data-tooltip':'拖动调整音箱朝向'}));
+      }
+      svg.append(g);
+    }
+  }
+  function update(){
+    query('control','active-source').value=active;query('control','unit').value=unit;query('control','selected').value=selected;
+    query('control','lock').checked=locked;query('control','ready').checked=ready;
+    root.querySelectorAll('[data-unit]').forEach(e=>e.textContent=`(${unit})`);
+    const current=find(selected),source=selected.startsWith('S');
+    for(const key of ['x','y','z','yaw','pitch']){
+      const input=query('edit',key);input.value=format(['x','y','z'].includes(key)?toUnit(current[key]):(current[key]??0));
+      input.disabled=source&&locked;input.max=key==='x'?toUnit(room.width):key==='y'?toUnit(room.length):key==='z'?toUnit(room.height):key==='yaw'?359.9:90;
+    }
+    query('section','yaw').hidden=!source;query('section','pitch').hidden=!source;query('action','aim').disabled=!source||locked;
+    const p=pair(),safe=p.source_off_axis_degrees===null?'两点重合':`${format(p.source_off_axis_degrees)}°`;
+    query('value','pair').textContent=`${p.source_id} → ${p.receiver_id} · 距离 ${format(toUnit(p.distance_cm))} ${unit} · 音箱偏轴 ${safe}`;
+    query('value','facing').textContent=`当前音箱朝向 ${format(p.source_yaw_degrees)}°；${p.receiver_id} 话筒正面建议朝 ${format(p.microphone_yaw_suggestion_degrees)}°，俯仰 ${format(p.microphone_pitch_suggestion_degrees)}°。`;
+    const body=query('value','rows');body.replaceChildren();
+    for(const item of all()){
+      const row=document.createElement('tr');
+      const yaw=item.id.startsWith('S')?item.yaw:angle(item,find(active));
+      for(const [i,text]of [item.id,format(toUnit(item.x)),format(toUnit(item.y)),format(toUnit(item.z)),`${format(yaw)}°`].entries()){
+        const cell=document.createElement('td');cell.textContent=text;if(i>0)cell.className='text-end tabular-nums';row.append(cell);
+      }body.append(row);
+    }
+    query('action','send').textContent=ready?`继续 ${active}–${pairPoint().id} 的 RIR`:'发送这套布置方案';
+    draw();
+  }
+  query('control','active-source').addEventListener('change',e=>{active=e.target.value;if(selected.startsWith('S'))selected=active;invalidate();update();persist();});
+  query('control','selected').addEventListener('change',e=>{selected=e.target.value;if(selected.startsWith('S'))active=selected;invalidate();update();persist();});
+  query('control','unit').addEventListener('change',e=>{unit=e.target.value;update();persist();});
+  query('control','lock').addEventListener('change',e=>{locked=e.target.checked;update();persist();});
+  query('control','ready').addEventListener('change',e=>{
+    if(e.target.checked&&pair().distance_cm<1){e.target.checked=false;message('声源与话筒点位重合；请先分开摆放。');return;}
+    ready=e.target.checked;update();persist();
+  });
+  root.querySelectorAll('[data-edit]').forEach(input=>input.addEventListener('change',()=>{
+    const p=find(selected),key=input.dataset.edit;if(p.id.startsWith('S')&&locked)return;
+    if(input.value===''||!Number.isFinite(Number(input.value))){update();return;}
+    let value=Number(input.value);if(['x','y','z'].includes(key))value=fromUnit(value);
+    p[key]=key==='yaw'?normal(value):clamp(value,key==='pitch'?-90:0,key==='x'?room.width:key==='y'?room.length:key==='z'?room.height:90);
+    invalidate();update();persist();
+  }));
+  query('action','aim').addEventListener('click',()=>{
+    if(locked||!selected.startsWith('S'))return;
+    const centre={x:0,y:0,z:0};for(const p of data.receivers){centre.x+=p.x/6;centre.y+=p.y/6;centre.z+=p.z/6;}
+    const p=find(selected);p.yaw=angle(p,centre);p.pitch=deg(Math.atan2(centre.z-p.z,Math.hypot(centre.x-p.x,centre.y-p.y)));
+    invalidate();update();persist();message('音箱朝向建议已更新；现场调整后，在该声源位置测完六个麦位前保持不变。');
+  });
+  function pointer(e){const r=svg.getBoundingClientRect();return{x:(e.clientX-r.left)*width/r.width,y:(e.clientY-r.top)*width/r.width};}
+  svg.addEventListener('pointerdown',e=>{
+    const hit=e.target.closest('[data-drag],[data-rotate]');if(!hit)return;
+    const id=hit.dataset.drag||hit.dataset.rotate;selected=id;if(id.startsWith('S'))active=id;
+    if(id.startsWith('S')&&locked){update();message('两处音箱位置已固定，可调整话筒测点。');return;}
+    const p=find(id),xy=pointer(e);drag={id,type:hit.hasAttribute('data-rotate')?'rotate':'move',pointer:e.pointerId,dx:xy.x-origin.x-p.x*scale,dy:xy.y-origin.y-p.y*scale};
+    invalidate();svg.setPointerCapture(e.pointerId);e.preventDefault();update();
+  });
+  svg.addEventListener('pointermove',e=>{
+    if(!drag||drag.pointer!==e.pointerId)return;
+    const p=find(drag.id),xy=pointer(e);
+    if(drag.type==='move'){p.x=clamp((xy.x-origin.x-drag.dx)/scale,0,room.width);p.y=clamp((xy.y-origin.y-drag.dy)/scale,0,room.length);}
+    else p.yaw=normal(deg(Math.atan2(xy.x-origin.x-p.x*scale,-(xy.y-origin.y-p.y*scale))));
+    invalidate();update();
+  });
+  function end(e){if(drag&&drag.pointer===e.pointerId){drag=null;persist();}}
+  svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+  query('action','send').addEventListener('click',async()=>{
+    const payload=pack(),prompt='请记录这套 2 个声源位置 × 6 个话筒位置的房间 IR 测量方案。所有坐标以左前角地面为原点，单位 cm。'+
+      (ready?`我已在现场摆到 ${active}–${pairPoint().id}；请检查路由与低电平设置后，先对这个组合测两次独立扫频。`:'这是起始摆位方案，尚未全部现场核对；请先帮我检查布置，等现场就位后再播放。')+
+      '\n同一只 LYD 7 依次搬到 S1、S2，播放均为 DM3 USB 1；C414 为 USB 9。每处声源完成六个麦位前保持音箱方向不变。\n'+JSON.stringify(payload,null,2)+
+      '\n不要将方案坐标追填为前四轮噪声测量的已知坐标。';
+    if(typeof window.openai?.sendFollowUpMessage==='function'){
+      try{await window.openai.sendFollowUpMessage({prompt,title:ready?`测量 ${active}–${pairPoint().id}`:'检查两声源、六麦位方案'});message('已提交当前方案和测点。');return;}catch{}
+    }
+    query('section','fallback').hidden=false;root.querySelector('textarea').value=prompt;message('可复制下方记录回对话继续。');
+  });
+  restore(window.openai?.widgetState,true);
+  window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState){restore(e.detail.globals.widgetState);update();}});
+  new ResizeObserver(draw).observe(root);update();
+})();
+</script>

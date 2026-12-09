@@ -1,0 +1,37 @@
+PROJECT BRIEF / DECEMBER 2026
+
+Measuring Studio Varèse
+
+Noise, room impulse responses, and a semi-automated REW workflow
+
+Yvonne Yuan | UCSB | Measurements: December 7, 2026 | Summary: December 8, 2026
+
+I built a Python workflow around Room EQ Wizard (REW), its local API, and rew-iqc to measure noise and room impulse responses (RIRs), generate reports, and establish a baseline for placement, treatment, and speaker-EQ experiments.
+
+Setup and measurement procedure
+
+Room: 200 × 240 × 100 in (78.7 m³). Input: AKG C414 XLS → DM3 USB input 9 → REW. S1: Dynaudio LYD 7. Source outputs: USB 1 and 4. Mic orientation: front wall throughout the IR survey.
+
+Noise: four 60 s captures at one fixed point; automated averaging, timing, retrieval, and plotting. Provisional level reference: a 1 kHz tone measured at 64.2 dBA with iPhone/NIOSH SLM.
+
+RIR: two fixed sources × six receivers; 34 sweeps saved (20 Hz-20 kHz, 48 kHz, 256k). Manual sweep starts (automatic control required REW Pro); automated output switching, export, repeat checks, and analysis. Primary set: latest two captures per path (24); 10 extras retained.
+
+Measured results
+
+A: R1: speakers on (count unrecorded); R2: all speakers off; R3/R4: only S1 powered, idle. Dashed: legacy NC15/20. dBA: synthesized octave-band estimates. B: each curve referenced to its 300-1000 Hz median; 1/12-octave smoothing. *P5 awaits repeatability review.
+
+Figure: background-noise spectra with legacy NC15/20 curves, and S1 relative frequency response at six receiver positions.
+
+Noise: provisional NC18 (R1), at or below NC15 (R2), and NC19 (R3/R4). Absolute accuracy and measurement-chain self-noise remain unverified.
+
+Decay: screened T20: 0.18-0.24 s at 500 Hz; 0.12-0.15 s at 1-4 kHz. Only 28/48 path-band combinations passed paired-fit checks. T20 extrapolates a 20 dB decay segment to a 60 dB decay time.
+
+Response: S1: recurring 75 Hz dip; spatial mean peak near 192 Hz (approximately +7 dB). Median same-frequency spread across six positions over 60-300 Hz: about 9 dB per source. S2→P1: strong peak about 7 ms after the main IR peak.
+
+AI contribution and deliverables
+
+AI assisted with planning, coding, API operation, analysis, and writing. I handled hardware, microphone moves, phone readings, and sweep starts. Outputs: IR WAVs, frequency-response data, metadata, scripts, plots, and reports.
+
+Limits and next step
+
+Responses include speaker, room, and mic coloration. No timing reference or mic frequency-response calibration; omni intended, not independently verified. NC compliance and whole-room RT60 remain unvalidated. Next: recheck S1→P5, investigate placement/reflections, and test a small EQ trial with matched remeasurement. EQ has not been applied.
